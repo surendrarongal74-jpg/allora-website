@@ -1,7 +1,5 @@
 name: Publish ALLORA website source
 on:
-  schedule:
-    - cron: '*/5 * * * *'
   workflow_dispatch:
 permissions:
   contents: write
@@ -9,20 +7,4 @@ jobs:
   expand-source:
     runs-on: ubuntu-latest
     steps:
-      - name: Check out repository
-        uses: actions/checkout@v4
-      - name: Download website source (videos excluded)
-        run: |
-          curl -fL 'https://d2ol7oe51mr4n9.cloudfront.net/user_36Qf5ncsMGKGgdN59jdYnH0opH0/8b3ab1a4-ca06-4699-a236-22e937db901b.gz' -o /tmp/allora-site-source.tar.gz
-          tar -xzf /tmp/allora-site-source.tar.gz -C .
-      - name: Commit website files
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A
-          if git diff --cached --quiet; then
-            echo "No source changes to commit"
-            exit 0
-          fi
-          git commit -m "Add ALLORA website source (videos excluded)"
-          git push
+      - run: echo "Source archive has already been expanded into the repository."
