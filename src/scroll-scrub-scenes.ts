@@ -1,0 +1,55 @@
+import type { ScrollScrubScene, ScrollScrubTheme } from "@/components/scroll-scrub/scroll-scrub";
+
+export const scrollScrubTheme: ScrollScrubTheme = {
+  accent: "#f47735",
+  background: "#f7f5f2",
+  ink: "#171717",
+  muted: "#55514e",
+};
+
+export const scrollScrubScenes: ScrollScrubScene[] = [
+  {
+    body: "A personal AI agent that helps you think, research and get meaningful work done — all in one place.",
+    clip: "/assets/world/allora-desktop.mp4",
+    id: "hero",
+    kicker: "MEET ALLORA",
+    label: "Intro",
+    mobileClip: "/assets/world/allora-mobile.mp4",
+    mobilePoster: "/assets/world/allora-mobile-poster.png",
+    poster: "/assets/world/allora-desktop-poster.png",
+    tags: ["Think · Research · Create", "Your own AI workspace"],
+    title: "Your ideas deserve an agent.",
+    scroll: 1.25,
+    objectPosition: "50% 50%",
+  },
+  {
+    body: "A connected workspace brings information, insights and useful tools into one clear view — so you can focus on what matters.",
+    clip: "/assets/world/allora-interface.mp4",
+    id: "connected-workspace",
+    kicker: "ONE CONNECTED SPACE",
+    label: "Workspace",
+    mobileClip: "/assets/world/allora-interface-mobile.mp4",
+    mobilePoster: "/assets/world/allora-interface-mobile-poster.png",
+    poster: "/assets/world/allora-interface-poster.png",
+    tags: ["Tools in one place", "Clarity from complexity"],
+    title: "Bring your work together.",
+    scroll: 1.2,
+    objectPosition: "50% 50%",
+    mobileObjectPosition: "50% 50%",
+  },
+  {
+    body: "At the center is your personal agent — ready to help you explore ideas, connect the dots and move from intention to action.",
+    clip: "/assets/world/allora-ecosystem.mp4",
+    id: "agent-ecosystem",
+    kicker: "YOUR AGENT. YOUR WORLD.",
+    label: "Ecosystem",
+    mobileClip: "/assets/world/allora-ecosystem-mobile.mp4",
+    mobilePoster: "/assets/world/allora-ecosystem-mobile-poster.png",
+    poster: "/assets/world/allora-ecosystem-poster.png",
+    tags: ["Personal AI", "A world of possibilities"],
+    title: "A smarter way forward.",
+    scroll: 1.3,
+    objectPosition: "50% 50%",
+    mobileObjectPosition: "50% 50%",
+  },
+];
