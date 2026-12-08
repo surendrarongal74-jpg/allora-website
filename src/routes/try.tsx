@@ -5,7 +5,7 @@ import { ArrowLeft, ArrowDownToLine, Smartphone, ShieldCheck, Check, ArrowUpRigh
 
 export const Route = createFileRoute("/try")({ component: TryApp });
 const APK = "https://github.com/surendrarongal74-jpg/allora-agent/releases/download/android/allora.apk";
-const mascot = "/assets/brand/allora-mascot-logo.png";
+const mascot = "/assets/brand/allora-mascot.png";
 const instagramUrl = "https://www.instagram.com/allora_agent?lqvp=Zml4Y2dlMTd1djQz";
 
 function TryApp() {

@@ -5,8 +5,8 @@ import { ArrowDown, ArrowRight, ArrowUpRight, Download, Sparkles, Globe2, Workfl
 
 export const Route = createFileRoute("/")({ component: Index });
 const APK = "https://github.com/surendrarongal74-jpg/allora-agent/releases/download/android/allora.apk";
-const mascot = "/assets/brand/allora-mascot-logo.png";
-const fullMascot = "/assets/brand/allora-mascot-cutout.png";
+const mascot = "/assets/brand/allora-mascot.png";
+const fullMascot = "/assets/brand/allora-mascot-cutout.webp";
 const instagramUrl = "https://www.instagram.com/allora_agent?lqvp=Zml4Y2dlMTd1djQz";
 
 const features = [
@@ -48,7 +48,7 @@ function Index() {
 
     <div className="v2-marquee" aria-label="Think, research, create, make progress"><div className="v2-marquee-track">{Array.from({length:2}).map((_,i)=><div className="v2-marquee-set" key={i}><span>THINK CLEARER</span><b>✳</b><span>RESEARCH DEEPER</span><b>✳</b><span>CREATE WITH PURPOSE</span><b>✳</b><span>MOVE WORK FORWARD</span><b>✳</b></div>)}</div></div>
 
-    <section className="v2-story" id="story"><div className="v2-story-image"><img src="/assets/reference/allora-origin-card.png" alt="ALLORA mascot working on a laptop, with the message: Your personal AI agent. A smarter tomorrow."/></div><div className="v2-story-copy"><span className="v2-eyebrow">THE ORIGIN OF ALLORA</span><h2>A smarter way<br/>to turn <em>possibility</em><br/>into progress.</h2><p>ALLORA is more than a chat window. It is a personal AI agent experience designed to bring thinking, research, tools and everyday work into one connected place.</p><a className="v2-text-link" href="/try">Meet the app <ArrowUpRight size={16}/></a></div></section>
+    <section className="v2-story" id="story"><div className="v2-story-image"><img src="/assets/reference/allora-origin-card.webp" alt="ALLORA mascot working on a laptop, with the message: Your personal AI agent. A smarter tomorrow."/></div><div className="v2-story-copy"><span className="v2-eyebrow">THE ORIGIN OF ALLORA</span><h2>A smarter way<br/>to turn <em>possibility</em><br/>into progress.</h2><p>ALLORA is more than a chat window. It is a personal AI agent experience designed to bring thinking, research, tools and everyday work into one connected place.</p><a className="v2-text-link" href="/try">Meet the app <ArrowUpRight size={16}/></a></div></section>
 
     <section className="v2-capabilities" id="capabilities"><div className="v2-section-head"><div><span className="v2-eyebrow">WHAT YOUR AGENT CAN HELP WITH</span><h2>One agent.<br/><em>More possibilities.</em></h2></div><p>Start with what you want to accomplish. ALLORA helps you find a path from the first thought to the next useful step.</p></div><div className="v2-feature-grid">{features.map(({icon:Icon,n,title,text})=><article className="v2-feature" key={n}><div className="v2-feature-top"><span>{n}</span><Icon size={22}/></div><h3>{title}</h3><p>{text}</p><ArrowUpRight className="v2-feature-arrow" size={19}/></article>)}</div></section>
 
