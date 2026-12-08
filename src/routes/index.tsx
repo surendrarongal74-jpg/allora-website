@@ -1,101 +1,63 @@
+import { InstagramLogo, LinkedinLogo } from "@phosphor-icons/react";
 import { createFileRoute } from "@tanstack/react-router";
-import { ArrowDown, ArrowRight, ArrowUpRight, Check, ChevronDown, Globe2, Layers3, LockKeyhole, MessageSquareText, Monitor, Orbit, Sparkles, Workflow, Zap } from "lucide-react";
-import { ScrollScrub } from "@/components/scroll-scrub/scroll-scrub";
-import { scrollScrubScenes, scrollScrubTheme } from "@/scroll-scrub-scenes";
+import { useEffect } from "react";
+import { ArrowDown, ArrowRight, ArrowUpRight, Download, Sparkles, Globe2, Workflow, ShieldCheck, Mail, Check, Smartphone, Zap, Orbit } from "lucide-react";
 
-export const Route = createFileRoute("/")({
-  component: Index,
-});
+export const Route = createFileRoute("/")({ component: Index });
+const APK = "https://github.com/surendrarongal74-jpg/allora-agent/releases/download/android/allora.apk";
+const mascot = "/assets/brand/allora-mascot-logo.png";
+const fullMascot = "/assets/brand/allora-mascot-cutout.png";
+const instagramUrl = "https://www.instagram.com/allora_agent?lqvp=Zml4Y2dlMTd1djQz";
 
 const features = [
-  { icon: Sparkles, number: "01", title: "Think with you", text: "Turn rough thoughts into clear plans, useful answers and your next best step." },
-  { icon: Globe2, number: "02", title: "Research deeper", text: "Explore information, connect the dots and bring the important details together." },
-  { icon: Monitor, number: "03", title: "Work across the web", text: "Give your agent a browser workspace to navigate tasks and work with online tools." },
-  { icon: Workflow, number: "04", title: "Make things happen", text: "Bring tools and workflows together to move from a request to a finished result." },
-];
-
-const faqs = [
-  ["What is ALLORA?", "ALLORA is a personal AI agent ecosystem designed to help people think, research, create and work through tasks using connected tools and a dedicated workspace."],
-  ["Is ALLORA just another AI chatbot?", "No. The goal is to move beyond conversations into agentic workflows — where an assistant can use tools, work in a browser and help complete multi-step tasks with your direction."],
-  ["Can I use ALLORA for free?", "ALLORA is planned to be free initially. Availability and feature access may evolve as the product develops."],
-  ["Is my workspace private?", "ALLORA is being designed around individual user workspaces and separation of user data. We will publish clear privacy and security details as the product's capabilities are finalized."],
-  ["Is there a mobile app?", "The Android experience is being developed, and an iOS version is planned."],
+  { icon: Sparkles, n: "01", title: "Think with you", text: "Shape rough ideas into clear plans, useful answers and practical next steps." },
+  { icon: Globe2, n: "02", title: "Research deeper", text: "Explore information, connect the dots and bring important details together." },
+  { icon: Workflow, n: "03", title: "Get work moving", text: "Bring tools and workflows together to help turn a request into real progress." },
 ];
 
 function Index() {
-  return (
-    <main className="allora-site">
-      <header className="site-nav">
-        <a className="brand" href="#top" aria-label="ALLORA home">
-          <span className="brand-mark"><span>A</span><i /></span>
-          <span>ALLORA</span>
-        </a>
-        <nav className="desktop-nav" aria-label="Main navigation">
-          <a href="#about">About</a><a href="#capabilities">Capabilities</a><a href="#how">How it works</a><a href="#faq">FAQ</a>
-        </nav>
-        <a className="nav-cta" href="mailto:allorasupport@gmail.com">Get in touch <ArrowUpRight size={15} /></a>
-      </header>
+  useEffect(() => {
+    const targets = document.querySelectorAll<HTMLElement>(
+      ".v2-story, .v2-section-head, .v2-feature, .v2-workspace-copy, .v2-product-card, .v2-steps article, .v2-final, .try-copy, .try-art, .try-install, .try-instructions article, .try-help"
+    );
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (!("IntersectionObserver" in window)) return;
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.14, rootMargin: "0px 0px -35px 0px" });
+    targets.forEach((target, index) => {
+      target.classList.add("motion-reveal");
+      target.style.setProperty("--reveal-delay", `${Math.min(index % 4, 3) * 85}ms`);
+      observer.observe(target);
+    });
+    return () => observer.disconnect();
+  }, []);
+  return <main className="allora-v2">
+    <header className="v2-nav"><a className="v2-brand" href="/" aria-label="ALLORA home"><img src={mascot} alt=""/><span>ALLORA</span></a><nav><a href="#story">Our story</a><a href="#capabilities">Capabilities</a><a href="#how">How it works</a></nav><a className="v2-nav-cta" href="/try">Try the app <ArrowUpRight size={16}/></a></header>
 
-      <section id="top" className="hero-wrap">
-        <ScrollScrub scenes={scrollScrubScenes} theme={scrollScrubTheme} />
-        <div className="hero-bottomline"><span>PERSONAL AI, BUILT TO DO MORE</span><a href="#about">SCROLL TO EXPLORE <ArrowDown size={13} /></a><span>AN AGENT FOR YOUR EVERYDAY</span></div>
-      </section>
+    <section className="v2-hero" id="top">
+      <div className="v2-hero-copy"><span className="v2-eyebrow"><i/> YOUR PERSONAL AI AGENT</span><h1>Your ideas<br/>deserve <em>an agent.</em></h1><p>Think bigger. Research deeper. Get meaningful work done — with one personal AI agent by your side.</p><div className="v2-actions"><a className="v2-button dark" href="/try">Try ALLORA <ArrowUpRight size={17}/></a><a className="v2-button light" href="#story">Discover ALLORA <ArrowDown size={16}/></a></div><div className="v2-proof"><span><Check size={14}/> Made for everyday work</span><span><Check size={14}/> Android app available</span></div></div>
+      <div className="v2-hero-art"><div className="v2-glow"/><div className="v2-orbit orbit-one"/><div className="v2-orbit orbit-two"/><div className="v2-mascot-card"><img className="v2-full-mascot" src={fullMascot} alt="The full orange ALLORA mascot"/><span className="mascot-spark spark-a">✳</span><span className="mascot-spark spark-b">✦</span></div><div className="v2-float-note note-one"><Sparkles size={15}/> Ideas into action</div><div className="v2-float-note note-two"><Orbit size={15}/> One personal agent</div></div>
+      <div className="v2-hero-bottom"><span>01 — A NEW WAY TO WORK</span><span>SCROLL TO EXPLORE ↓</span></div>
+    </section>
 
-      <section className="intro-section intro-visual-only" id="about" aria-label="Meet the ALLORA mascot">
-        <div className="mascot-stage"><div className="orbit orbit-one" /><div className="orbit orbit-two" /><img src="/assets/brand/allora-mascot.png" alt="ALLORA orange mascot" /><span className="float-note note-left">YOUR PERSONAL AGENT</span><span className="float-note note-right">READY WHEN YOU ARE</span><span className="stage-caption">A NEW WAY TO WORK WITH AI</span></div>
-      </section>
+    <div className="v2-marquee" aria-label="Think, research, create, make progress"><div className="v2-marquee-track">{Array.from({length:2}).map((_,i)=><div className="v2-marquee-set" key={i}><span>THINK CLEARER</span><b>✳</b><span>RESEARCH DEEPER</span><b>✳</b><span>CREATE WITH PURPOSE</span><b>✳</b><span>MOVE WORK FORWARD</span><b>✳</b></div>)}</div></div>
 
-      <section className="origin-card-section" aria-label="The idea behind ALLORA">
-        <div className="origin-card">
-          <div className="origin-art"><img src="/assets/brand/allora-mascot.png" alt="ALLORA mascot" /><span className="origin-orbit" /></div>
-          <div className="origin-quote"><span className="quote-mark">“</span><span className="origin-kicker">THE NEXT CHAPTER OF AI</span><h2>From ideas<br />to <em>real action.</em></h2><p>Built in India, imagined for a world where everyone can work with intelligent agents.</p><span className="quote-mark quote-close">”</span></div>
-        </div>
-      </section>
+    <section className="v2-story" id="story"><div className="v2-story-image"><img src="/assets/reference/allora-origin-card.png" alt="ALLORA mascot working on a laptop, with the message: Your personal AI agent. A smarter tomorrow."/></div><div className="v2-story-copy"><span className="v2-eyebrow">THE ORIGIN OF ALLORA</span><h2>A smarter way<br/>to turn <em>possibility</em><br/>into progress.</h2><p>ALLORA is more than a chat window. It is a personal AI agent experience designed to bring thinking, research, tools and everyday work into one connected place.</p><a className="v2-text-link" href="/try">Meet the app <ArrowUpRight size={16}/></a></div></section>
 
-      <section className="flash-tour-section" aria-label="A glimpse inside ALLORA">
-        <div className="flash-tour-heading"><span className="section-label">A CLOSER LOOK</span><h2>Meet your agent.<br /><em>See what’s possible.</em></h2></div>
-        <div className="tour-stage">
-          <article className="tour-panel tour-panel-left"><div className="tour-window"><span>01 / THINK</span><div className="tour-orb">A</div><b>Start with an idea.</b><small>Turn a thought into a clear plan.</small></div></article>
-          <article className="tour-panel tour-panel-center"><div className="tour-window"><span>02 / RESEARCH</span><div className="tour-browser"><i/><i/><i/><div className="browser-lines"><b>Research, connected.</b><small>Sources · Notes · Insights</small><div/><div/><div/></div></div><b>Explore with context.</b><small>Bring useful information together.</small></div></article>
-          <article className="tour-panel tour-panel-right"><div className="tour-window"><span>03 / CREATE</span><div className="tour-create"><Sparkles size={24}/><b>Make it happen.</b><small>Ideas become useful work.</small></div><b>Move work forward.</b><small>Keep your next step in reach.</small></div></article>
-        </div>
-        <div className="tour-caption"><span>ONE PERSONAL AGENT</span><span>THINK · RESEARCH · CREATE · DO</span></div>
-      </section>
+    <section className="v2-capabilities" id="capabilities"><div className="v2-section-head"><div><span className="v2-eyebrow">WHAT YOUR AGENT CAN HELP WITH</span><h2>One agent.<br/><em>More possibilities.</em></h2></div><p>Start with what you want to accomplish. ALLORA helps you find a path from the first thought to the next useful step.</p></div><div className="v2-feature-grid">{features.map(({icon:Icon,n,title,text})=><article className="v2-feature" key={n}><div className="v2-feature-top"><span>{n}</span><Icon size={22}/></div><h3>{title}</h3><p>{text}</p><ArrowUpRight className="v2-feature-arrow" size={19}/></article>)}</div></section>
 
-      <section className="collaborators-section" aria-label="What ALLORA brings together">
-        <span className="collab-kicker">ONE AGENT. MANY CAPABILITIES.</span>
-        <div className="collab-marquee"><div className="collab-track"><span>THINK</span><i>✳</i><span>RESEARCH</span><i>✳</i><span>CREATE</span><i>✳</i><span>CONNECT</span><i>✳</i><span>AUTOMATE</span><i>✳</i><span>THINK</span><i>✳</i><span>RESEARCH</span><i>✳</i><span>CREATE</span><i>✳</i><span>CONNECT</span><i>✳</i><span>AUTOMATE</span><i>✳</i></div></div>
-        <div className="collab-description"><p>ALLORA brings your digital work closer together — with one agent that can help you plan, explore and act across connected tools.</p><div className="collab-pills"><span>PERSONAL WORKSPACE</span><span>CONNECTED TOOLS</span><span>HUMAN GUIDANCE</span></div></div>
-      </section>
+    <section className="v2-workspace"><div className="v2-workspace-copy"><span className="v2-eyebrow">YOUR SPACE. YOUR FLOW.</span><h2>One conversation.<br/><em>A world of work.</em></h2><p>Bring your requests into one place. Organize the steps, connect useful tools and stay in control as your agent helps move things forward.</p><ul><li><Check size={16}/> A simple chat-first experience</li><li><Check size={16}/> Connected tools and workflows</li><li><Check size={16}/> Human guidance and control</li></ul><a className="v2-button dark" href="/try">Explore the app <ArrowUpRight size={17}/></a></div><div className="v2-product-card"><div className="v2-product-top"><span className="v2-mini-brand"><img src={mascot} alt=""/> ALLORA</span><span className="v2-online"><i/> YOUR WORKSPACE</span></div><div className="v2-chat-date">A NEW TASK · JUST NOW</div><div className="v2-chat-user">Help me turn this idea into a clear plan.</div><div className="v2-chat-agent"><img src={mascot} alt=""/><div><b>Let's make it happen.</b><p>We can break it into steps, explore the details and work through it together.</p><div className="v2-task-chips"><span><Check size={11}/> Plan</span><span><Globe2 size={11}/> Research</span><span><Zap size={11}/> Create</span></div></div></div><div className="v2-chat-input">Ask ALLORA anything... <span>↗</span></div></div></section>
 
-      <section className="capabilities-section" id="capabilities">
-        <div className="section-kicker"><span>02 / CAPABILITIES</span><span>ONE AGENT. MANY POSSIBILITIES.</span></div>
-        <div className="cap-heading"><h2>From “what if”<br />to <em>what’s next.</em></h2><p>Bring your goals into one place. ALLORA is designed to help you explore, decide and execute with less friction.</p></div>
-        <div className="feature-grid">{features.map(({icon: Icon, number, title, text}) => <article className="feature-card" key={number}><div className="feature-top"><span>{number}</span><Icon size={23} strokeWidth={1.5} /></div><h3>{title}</h3><p>{text}</p><span className="feature-arrow"><ArrowUpRight size={17} /></span></article>)}</div>
-      </section>
+    <section className="v2-how" id="how"><span className="v2-eyebrow">A SIMPLE WAY TO BEGIN</span><h2>From first thought<br/>to <em>forward motion.</em></h2><div className="v2-steps"><article><span>01</span><Smartphone size={22}/><h3>Tell ALLORA</h3><p>Describe your idea or task in your own words.</p></article><article><span>02</span><Sparkles size={22}/><h3>Shape the plan</h3><p>Explore options and decide on the next steps.</p></article><article><span>03</span><Workflow size={22}/><h3>Make progress</h3><p>Work through the task with your agent and stay in control.</p></article></div></section>
 
-      <section className="workspace-section">
-        <div className="workspace-copy"><div className="section-kicker"><span>03 / YOUR SPACE</span><span>MADE AROUND YOU</span></div><h2>Your digital world.<br /><em>One conversation.</em></h2><p>Start with a simple request. Let ALLORA help organize the steps, bring in the right tools and keep your work together in a personal workspace.</p><ul><li><Check size={16} /> A chat-first way to work</li><li><Check size={16} /> Connected tools and workflows</li><li><Check size={16} /> A dedicated space for your work</li></ul></div>
-        <div className="workspace-visual"><div className="window-top"><div className="window-dots"><i/><i/><i/></div><span>ALLORA / WORKSPACE</span><span className="window-status"><i/> READY</span></div><div className="mock-chat"><div className="mock-agent"><img src="/assets/brand/allora-mascot.png" alt="" /><div><b>ALLORA</b><small>Your personal agent</small></div><span>●</span></div><div className="chat-date">TODAY · YOUR WORKSPACE</div><div className="chat-bubble user-bubble">Help me turn this idea into a clear plan.</div><div className="chat-bubble agent-bubble"><span className="tiny-orb">A</span><div><b>Let's make it happen.</b><p>I'll break it into clear steps, research what we need and help you move forward.</p><div className="task-pills"><span><Check size={11}/> Outline</span><span><Globe2 size={11}/> Research</span><span><Workflow size={11}/> Next steps</span></div></div></div><div className="mock-input"><span>Ask ALLORA anything...</span><span className="send-icon"><ArrowUpRight size={16}/></span></div></div><div className="visual-foot"><span>YOUR SPACE, YOUR FLOW</span><span>01 — 03</span></div></div>
-      </section>
+    <section className="v2-final"><div className="v2-final-mascot"><img src={mascot} alt="ALLORA mascot"/></div><span className="v2-eyebrow">YOUR NEXT IDEA STARTS HERE</span><h2>Ready to meet<br/><em>your agent?</em></h2><p>Take ALLORA for a try on Android.</p><a className="v2-button dark" href="/try">Try the ALLORA app <ArrowUpRight size={17}/></a></section>
 
-      <section className="steps-section" id="how">
-        <div className="section-kicker"><span>04 / THE FLOW</span><span>LESS BUSYWORK. MORE MOMENTUM.</span></div>
-        <h2>It starts with <em>you.</em></h2>
-        <div className="steps-grid"><article><span>01</span><MessageSquareText size={24}/><h3>Tell ALLORA</h3><p>Describe what you want to do in your own words.</p></article><article><span>02</span><Layers3 size={24}/><h3>Plan together</h3><p>Break the goal into useful steps and bring the right tools into the flow.</p></article><article><span>03</span><Zap size={24}/><h3>Move forward</h3><p>Review the work, guide the agent and keep making progress.</p></article></div>
-      </section>
-
-      <section className="privacy-section">
-        <div className="privacy-icon"><LockKeyhole size={25}/></div><div><span className="section-label">BUILT AROUND YOUR WORK</span><h2>Your space should<br /><em>feel like yours.</em></h2><p>ALLORA is being designed with individual workspaces and user-level separation at its core. Privacy, control and clear permissions matter as agents become more capable.</p></div><div className="privacy-stamp"><Orbit size={24}/><span>PERSONAL<br/>BY DESIGN</span></div>
-      </section>
-
-      <section className="pricing-section" id="pricing"><div className="section-kicker"><span>05 / ACCESS</span><span>START WITH THE ESSENTIALS</span></div><div className="pricing-card"><div><span className="section-label">EARLY ACCESS</span><h2>More possibility.<br /><em>Less friction.</em></h2><p>ALLORA is planned to be free initially, so more people can explore what personal AI agents can do.</p><div className="price-note"><span>₹</span><b>0</b><small>INITIAL ACCESS</small></div></div><div className="pricing-side"><span className="included">WHAT WE'RE BUILDING</span><p><Check size={16}/> Personal AI agent experience</p><p><Check size={16}/> Research and productivity workflows</p><p><Check size={16}/> Connected tools and browser workspace</p><p><Check size={16}/> Android-first experience</p><a className="dark-cta" href="mailto:allorasupport@gmail.com">Stay connected <ArrowUpRight size={16}/></a><small>Features and availability may change as ALLORA evolves.</small></div></div></section>
-
-      <section className="faq-section" id="faq"><div className="section-kicker"><span>06 / QUESTIONS</span><span>GOOD TO KNOW</span></div><div className="faq-grid"><h2>A few things<br /><em>you might ask.</em></h2><div className="faq-list">{faqs.map(([q,a])=><details key={q}><summary>{q}<ChevronDown size={18}/></summary><p>{a}</p></details>)}</div></div></section>
-
-      <section className="final-cta"><div className="cta-orbit"><img src="/assets/brand/allora-mascot.png" alt="ALLORA mascot" /></div><span className="section-label">YOUR NEXT IDEA STARTS HERE</span><h2>Make room for<br /><em>what’s possible.</em></h2><p>Bring your ideas. Let’s explore what an agent can help you make happen.</p><a className="dark-cta" href="mailto:allorasupport@gmail.com">Connect with ALLORA <ArrowUpRight size={16}/></a></section>
-
-      <footer className="site-footer"><a className="brand" href="#top"><span className="brand-mark"><span>A</span><i/></span><span>ALLORA</span></a><span>PERSONAL AI. MORE POSSIBILITIES.</span><a href="mailto:allorasupport@gmail.com">allorasupport@gmail.com <ArrowUpRight size={14}/></a><small>© {new Date().getFullYear()} ALLORA. All rights reserved.</small></footer>
-    </main>
-  );
+    <footer className="v2-footer"><div className="v2-footer-top"><a className="v2-brand" href="/" aria-label="ALLORA home"><img src={mascot} alt=""/><span>ALLORA</span></a><span className="v2-footer-tag">PERSONAL AI. MORE POSSIBILITIES.</span><a href="mailto:allorasupport@gmail.com">allorasupport@gmail.com <ArrowUpRight size={14}/></a></div><div className="v2-founder"><span className="v2-founder-label">MEET YOUR PERSONAL AI AGENT</span><div className="v2-founder-name">ALLORA</div><div className="v2-founder-meta"><span>PERSONAL AI · MORE POSSIBILITIES</span><div className="v2-socials"><a href={instagramUrl} target="_blank" rel="noreferrer" aria-label="ALLORA on Instagram"><InstagramLogo size={18}/></a><a href="https://www.linkedin.com/in/allora-agent-5710a3442/" target="_blank" rel="noreferrer" aria-label="ALLORA on LinkedIn"><LinkedinLogo size={18}/></a><a href="mailto:allorasupport@gmail.com" aria-label="Email"><Mail size={17}/></a></div></div></div><div className="v2-footer-bottom"><span>© {new Date().getFullYear()} ALLORA. ALL RIGHTS RESERVED.</span><a href="/try">GET THE APP ↗</a></div></footer>
+  </main>;
 }
