@@ -1,7 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { ArrowDown, ArrowRight, ArrowUpRight, Check, ChevronDown, Globe2, Layers3, LockKeyhole, MessageSquareText, Monitor, Orbit, Sparkles, Workflow, Zap } from "lucide-react";
+import { ArrowDown, ArrowDownToLine, ArrowRight, ArrowUpRight, Check, ChevronDown, Globe2, Layers3, LockKeyhole, MessageSquareText, Monitor, Orbit, Sparkles, Workflow, Zap } from "lucide-react";
 import { ScrollScrub } from "@/components/scroll-scrub/scroll-scrub";
 import { scrollScrubScenes, scrollScrubTheme } from "@/scroll-scrub-scenes";
+import { AGENT_APP_URL, ANDROID_APK_URL } from "@/allora-links";
 
 export const Route = createFileRoute("/")({
   component: Index,
@@ -19,7 +20,7 @@ const faqs = [
   ["Is ALLORA just another AI chatbot?", "No. The goal is to move beyond conversations into agentic workflows — where an assistant can use tools, work in a browser and help complete multi-step tasks with your direction."],
   ["Can I use ALLORA for free?", "ALLORA is planned to be free initially. Availability and feature access may evolve as the product develops."],
   ["Is my workspace private?", "ALLORA is being designed around individual user workspaces and separation of user data. We will publish clear privacy and security details as the product's capabilities are finalized."],
-  ["Is there a mobile app?", "The Android experience is being developed, and an iOS version is planned."],
+  ["Is there a mobile app?", "Yes. Tap Download to get the Android app, or use Try it now to open ALLORA in your browser. An iOS version is planned."],
 ];
 
 function Index() {
@@ -33,7 +34,10 @@ function Index() {
         <nav className="desktop-nav" aria-label="Main navigation">
           <a href="#about">About</a><a href="#capabilities">Capabilities</a><a href="#how">How it works</a><a href="#faq">FAQ</a>
         </nav>
-        <a className="nav-cta" href="mailto:allorasupport@gmail.com">Get in touch <ArrowUpRight size={15} /></a>
+        <div className="nav-actions">
+          <a className="nav-download" href={ANDROID_APK_URL} download>Download <ArrowDownToLine size={15} /></a>
+          <a className="nav-cta" href={AGENT_APP_URL}>Try it now <ArrowUpRight size={15} /></a>
+        </div>
       </header>
 
       <section id="top" className="hero-wrap">
@@ -89,11 +93,11 @@ function Index() {
         <div className="privacy-icon"><LockKeyhole size={25}/></div><div><span className="section-label">BUILT AROUND YOUR WORK</span><h2>Your space should<br /><em>feel like yours.</em></h2><p>ALLORA is being designed with individual workspaces and user-level separation at its core. Privacy, control and clear permissions matter as agents become more capable.</p></div><div className="privacy-stamp"><Orbit size={24}/><span>PERSONAL<br/>BY DESIGN</span></div>
       </section>
 
-      <section className="pricing-section" id="pricing"><div className="section-kicker"><span>05 / ACCESS</span><span>START WITH THE ESSENTIALS</span></div><div className="pricing-card"><div><span className="section-label">EARLY ACCESS</span><h2>More possibility.<br /><em>Less friction.</em></h2><p>ALLORA is planned to be free initially, so more people can explore what personal AI agents can do.</p><div className="price-note"><span>₹</span><b>0</b><small>INITIAL ACCESS</small></div></div><div className="pricing-side"><span className="included">WHAT WE'RE BUILDING</span><p><Check size={16}/> Personal AI agent experience</p><p><Check size={16}/> Research and productivity workflows</p><p><Check size={16}/> Connected tools and browser workspace</p><p><Check size={16}/> Android-first experience</p><a className="dark-cta" href="mailto:allorasupport@gmail.com">Stay connected <ArrowUpRight size={16}/></a><small>Features and availability may change as ALLORA evolves.</small></div></div></section>
+      <section className="pricing-section" id="pricing"><div className="section-kicker"><span>05 / ACCESS</span><span>START WITH THE ESSENTIALS</span></div><div className="pricing-card"><div><span className="section-label">EARLY ACCESS</span><h2>More possibility.<br /><em>Less friction.</em></h2><p>ALLORA is planned to be free initially, so more people can explore what personal AI agents can do.</p><div className="price-note"><span>₹</span><b>0</b><small>INITIAL ACCESS</small></div></div><div className="pricing-side"><span className="included">WHAT WE'RE BUILDING</span><p><Check size={16}/> Personal AI agent experience</p><p><Check size={16}/> Research and productivity workflows</p><p><Check size={16}/> Connected tools and browser workspace</p><p><Check size={16}/> Android-first experience</p><a className="dark-cta" href={AGENT_APP_URL}>Try it now <ArrowUpRight size={16}/></a><small>Features and availability may change as ALLORA evolves.</small></div></div></section>
 
       <section className="faq-section" id="faq"><div className="section-kicker"><span>06 / QUESTIONS</span><span>GOOD TO KNOW</span></div><div className="faq-grid"><h2>A few things<br /><em>you might ask.</em></h2><div className="faq-list">{faqs.map(([q,a])=><details key={q}><summary>{q}<ChevronDown size={18}/></summary><p>{a}</p></details>)}</div></div></section>
 
-      <section className="final-cta"><div className="cta-orbit"><img src="/assets/brand/allora-mascot.png" alt="ALLORA mascot" /></div><span className="section-label">YOUR NEXT IDEA STARTS HERE</span><h2>Make room for<br /><em>what’s possible.</em></h2><p>Bring your ideas. Let’s explore what an agent can help you make happen.</p><a className="dark-cta" href="mailto:allorasupport@gmail.com">Connect with ALLORA <ArrowUpRight size={16}/></a></section>
+      <section className="final-cta"><div className="cta-orbit"><img src="/assets/brand/allora-mascot.png" alt="ALLORA mascot" /></div><span className="section-label">YOUR NEXT IDEA STARTS HERE</span><h2>Make room for<br /><em>what’s possible.</em></h2><p>Bring your ideas. Let’s explore what an agent can help you make happen.</p><div className="cta-actions"><a className="dark-cta" href={AGENT_APP_URL}>Try it now <ArrowUpRight size={16}/></a><a className="light-cta" href={ANDROID_APK_URL} download>Download app <ArrowDownToLine size={16}/></a></div></section>
 
       <footer className="site-footer"><a className="brand" href="#top"><span className="brand-mark"><span>A</span><i/></span><span>ALLORA</span></a><span>PERSONAL AI. MORE POSSIBILITIES.</span><a href="mailto:allorasupport@gmail.com">allorasupport@gmail.com <ArrowUpRight size={14}/></a><small>© {new Date().getFullYear()} ALLORA. All rights reserved.</small></footer>
     </main>

@@ -273,3 +273,12 @@
   .collaborators-section { padding-top: 34px; padding-bottom: 34px; }
   .collab-marquee { margin-top: 17px; margin-bottom: 16px; padding: 13px 0; }
 }
+
+/* Try it now + Download */
+.nav-actions{display:flex;align-items:center;gap:10px}
+.nav-download,.light-cta{display:inline-flex;align-items:center;gap:10px;padding:12px 18px;border-radius:99px;border:1px solid rgba(23,23,23,.22);background:rgba(247,245,242,.7);color:#171717!important;font-size:12px;font-weight:600;transition:transform .25s,border-color .25s,background .25s}
+.nav-download:hover,.light-cta:hover{transform:translateY(-3px);border-color:#171717;background:#fff}
+.cta-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;position:relative;z-index:1}
+.final-cta .light-cta{background:#f7f5f2;border-color:#171717}
+@media(max-width:640px){.nav-actions{gap:6px}.nav-download{padding:10px 12px;font-size:10px}}
+@media(prefers-reduced-motion:reduce){.nav-download,.light-cta{transition:none}}
