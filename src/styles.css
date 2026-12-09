@@ -477,3 +477,5 @@
   .motion-reveal,.motion-reveal.is-visible { opacity:1;transform:none;transition:none; }
   .v2-button.dark:hover,.v2-nav-cta:hover,.v2-socials a:hover,.try-instructions article:hover { transform:none; }
 }
+
+.v2-nav-actions{display:flex;align-items:center;gap:18px}.v2-nav-download{color:#5d5751;text-decoration:none;font-size:12px;font-weight:600;transition:color .2s}.v2-nav-download:hover{color:var(--v2-orange)}.v2-final .v2-button+.v2-button{margin-left:10px}@media(max-width:760px){.v2-nav-actions{gap:12px}.v2-nav-download{font-size:10px}.v2-final .v2-button+.v2-button{margin:10px 0 0}}
