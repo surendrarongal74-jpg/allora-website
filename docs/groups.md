@@ -41,10 +41,10 @@ under **Settings** on web and desktop, or **Advanced** on mobile. Keep it to one
 the bot is for.
 
 A bot messages your other bots (**Messaged** / **Message from**) only inside its own
-[space](https://allora-agent-flame.vercel.app/docs/spaces.md).
+[space](https://allora.2bd.net/docs/spaces.md).
 
 **Allow cross-space bot communication** in a bot's settings under **Permissions** does not change
-that. It applies to bots linked to [chat apps](https://allora-agent-flame.vercel.app/docs/messaging-apps.md). With it off, such a bot cannot
+that. It applies to bots linked to [chat apps](https://allora.2bd.net/docs/messaging-apps.md). With it off, such a bot cannot
 connect with another person's bot at all. With it on, it can connect with, and message, a bot in
 another space, once that bot's setting is on and its owner approves. In a linked chat-app group,
 replies also reach members' bots in other spaces only when both bots have it on.
@@ -58,4 +58,4 @@ the task; they have no chat or memory of their own.
 ## Bots that build bots
 
 A bot can create new bots, and with **Manage other bots** turned on it can also organize and
-configure your bots. See [Bots that manage bots](https://allora-agent-flame.vercel.app/docs/fleet-management.md).
+configure your bots. See [Bots that manage bots](https://allora.2bd.net/docs/fleet-management.md).

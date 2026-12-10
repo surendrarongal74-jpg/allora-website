@@ -20,7 +20,7 @@ For project-scoped connections, enter the **Project ID** and **Region** alongsid
 Use the region where your model is available; the form starts with `global`. These settings
 belong to each connection and are used both when checking the key and when running a bot.
 
-Connected providers are listed under **Providers** and are available in every [space](https://allora-agent-flame.vercel.app/docs/spaces.md).
+Connected providers are listed under **Providers** and are available in every [space](https://allora.2bd.net/docs/spaces.md).
 You can connect the same provider more than once; the bot model picker lists each connection's
 models separately and runs the bot on the connection you pick.
 
@@ -42,12 +42,12 @@ costs more, and helps on hard, multi-step work.
 ## Approval model
 
 **Approval model** is the model that checks bot actions when approvals are set to **Auto**. A fast,
-inexpensive model works well here. See [Approvals](https://allora-agent-flame.vercel.app/docs/approvals.md).
+inexpensive model works well here. See [Approvals](https://allora.2bd.net/docs/approvals.md).
 
 ## Per bot and per routine
 
 To give one bot a different model, open its settings, expand **Settings** (**Advanced** on
-mobile), and choose its **Model** and **Thinking**. A [routine](https://allora-agent-flame.vercel.app/docs/routines.md) can also have its own
+mobile), and choose its **Model** and **Thinking**. A [routine](https://allora.2bd.net/docs/routines.md) can also have its own
 model, for example a cheaper one for a simple daily check.
 
 > [!TIP]

@@ -1,5 +1,5 @@
-import{O as e,a as t,i as n,o as r,s as i}from"./index-CEB6AZRJ.js";var a=e(),o=`Help me troubleshoot ALLORA using this guide:
-https://allora-agent-flame.vercel.app/docs/troubleshooting/
+import{O as e,a as t,i as n,o as r,s as i}from"./index-BMRJ5O1i.js";var a=e(),o=`Help me troubleshoot ALLORA using this guide:
+https://allora.2bd.net/docs/troubleshooting/
 
 Error code: <code from the relevant section>
 App version: <version>

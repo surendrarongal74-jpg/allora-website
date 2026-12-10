@@ -35,12 +35,12 @@ the current run.
 - **Attach file** adds files and images. If the bot's model can't read images, you can still
   send the picture as a file for the bot to work with.
 - Type **@** to mention another bot, a group, a routine or a connected app.
-- Type **/** at the start of a message to use a [skill](https://allora-agent-flame.vercel.app/docs/skills.md).
+- Type **/** at the start of a message to use a [skill](https://allora.2bd.net/docs/skills.md).
 - Hover a message to **React**, **Reply**, **Copy**, or **Pin** (up to 20 pinned messages per chat,
   accessible from the chat header). Select text in a reply to quote just that part; you can quote
   several passages in one reply. On an image message, you can skip the image in future model turns
   while keeping it visible in chat.
-- Hold the microphone to talk instead of typing. See [Voice and calls](https://allora-agent-flame.vercel.app/docs/voice-and-calls.md).
+- Hold the microphone to talk instead of typing. See [Voice and calls](https://allora.2bd.net/docs/voice-and-calls.md).
 
 Bots reply with formatted text, tables, charts, files and [pages](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/pages.md). Files they send open
 in a preview and can be downloaded. Every file a bot has sent is also listed under **Artifacts** in
@@ -58,7 +58,7 @@ When something is left open until a known time ("I'll send the contract on Frida
 set itself a follow-up for then. It stays quiet if the item is already done.
 
 When a bot needs something from you, it posts a card in the chat: a question, an
-[approval](https://allora-agent-flame.vercel.app/docs/approvals.md), or a request to take over its screen. Cards never block the chat; you
+[approval](https://allora.2bd.net/docs/approvals.md), or a request to take over its screen. Cards never block the chat; you
 can answer later.
 
 ## Bot settings
@@ -69,15 +69,15 @@ tap the bot's name to open its profile, then tap **Edit** to open **Chat setting
 - **Name** and avatar: pick a shape and color, or upload an image.
 - **Notifications**: **When it finishes or needs input**.
 - **Open work**: the to-do list the bot keeps for itself. You can add, complete or remove items.
-- **Memory**: what the bot has written down. See [Memory](https://allora-agent-flame.vercel.app/docs/memory.md).
+- **Memory**: what the bot has written down. See [Memory](https://allora.2bd.net/docs/memory.md).
 
 Under **Advanced**:
 
-- **Model** and **Thinking**: override the [model](https://allora-agent-flame.vercel.app/docs/models.md) for this bot.
-- **Computer**: **Team** or **Private**. See [The bot's computer](https://allora-agent-flame.vercel.app/docs/computer.md).
+- **Model** and **Thinking**: override the [model](https://allora.2bd.net/docs/models.md) for this bot.
+- **Computer**: **Team** or **Private**. See [The bot's computer](https://allora.2bd.net/docs/computer.md).
 - **Voice**: **Read replies aloud** and the bot's voice.
 - **Permissions**: **Allow cross-space bot communication** (for bots linked to chat apps only) and
-  [**Manage other bots**](https://allora-agent-flame.vercel.app/docs/fleet-management.md).
+  [**Manage other bots**](https://allora.2bd.net/docs/fleet-management.md).
 - **Instructions**: the bot's standing instructions. You can also ask the bot in chat to change
   them, or its name, model, thinking, voice and read-aloud; instruction and setting changes
   show **Undo** in the chat. Memory scope stays in Settings, since shared memory changes what the bot can read.
@@ -86,7 +86,7 @@ Under **Advanced**:
 - **Tools**: **Disable a tool** the bot should never use.
 - **Reply in short texts** (with the **Short texts** lab enabled): the bot replies in brief
   text-message bubbles and places long deliverables on a saved page with a short summary in chat.
-- **Export** downloads the bot's setup as a file, which [Import an agent](https://allora-agent-flame.vercel.app/docs/import-an-agent.md#from-allora)
+- **Export** downloads the bot's setup as a file, which [Import an agent](https://allora.2bd.net/docs/import-an-agent.md#from-allora)
   can read; a space's settings export several bots as one `.zip`. **Clear conversation** empties
   the chat.
 

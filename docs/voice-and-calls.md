@@ -25,7 +25,7 @@ pick a **Provider** and add its **API key**:
 Then choose a **Voice**, and use **Hear a sample** to check it. **Speech model** and
 **Transcription model** let you pick the provider's models.
 
-Voice settings apply to every [space](https://allora-agent-flame.vercel.app/docs/spaces.md). A space can customize them in its settings.
+Voice settings apply to every [space](https://allora.2bd.net/docs/spaces.md). A space can customize them in its settings.
 
 ## Talk instead of typing
 

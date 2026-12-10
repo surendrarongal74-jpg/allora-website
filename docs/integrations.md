@@ -12,14 +12,14 @@ The easiest way is to ask: "connect my Google Calendar". The bot posts a card in
 On web and desktop, choose **Connect apps** at the bottom of the sidebar to open **Integrations**.
 Search or browse **Apps** by category. For a catalog app such as Gmail, choose **Add**.
 
-Once an app is connected, every bot in the [space](https://allora-agent-flame.vercel.app/docs/spaces.md) can use it. You don't set it up per
+Once an app is connected, every bot in the [space](https://allora.2bd.net/docs/spaces.md) can use it. You don't set it up per
 bot. Choose **Added** to open the app's details, then **Add another** to connect another account.
 To rename an account, edit its label and press Enter. Choose **Remove** next to an account to
 disconnect only that account, or **Uninstall** to remove the whole app.
 
 > [!NOTE]
 > The app catalog depends on your server. A self-hosted server shows it only when the operator has
-> configured an app catalog. See [Self-hosting](https://allora-agent-flame.vercel.app/docs/self-host.md). Custom sources, below, work on any
+> configured an app catalog. See [Self-hosting](https://allora.2bd.net/docs/self-host.md). Custom sources, below, work on any
 > server.
 
 ## Use your phone's calendar and reminders
@@ -49,7 +49,7 @@ The **+** in **Integrations** adds tools that aren't in the catalog:
 - **OpenAPI** and **GraphQL**: point at an API's description and the bot can call it.
 - **Executor**: a tool gateway you sign in to with your Executor account. For a self-hosted
   Executor, change the URL to its own `/mcp` address.
-- **From GitHub**: install a plugin from its repository. See [Build a plugin](https://allora-agent-flame.vercel.app/docs/build-a-plugin.md).
+- **From GitHub**: install a plugin from its repository. See [Build a plugin](https://allora.2bd.net/docs/build-a-plugin.md).
 
 Choose an authentication method (**No auth**, **Bearer token** or **API key header**) and then
 **Verify and add**. Credentials are encrypted and never sent to the model.
@@ -100,11 +100,11 @@ When a bot wants a server it hasn't used before, it asks first in the chat. Choo
 
 ## Available in
 
-If you have more than one [space](https://allora-agent-flame.vercel.app/docs/spaces.md), each skill, MCP server and plugin you add has an
+If you have more than one [space](https://allora.2bd.net/docs/spaces.md), each skill, MCP server and plugin you add has an
 **Available in** choice: **All spaces**, including spaces you create later, or only the spaces you
 pick. App connections stay in the space you connected them in.
 
 ## APIs without an integration
 
 For a service with only an API key or a website login, ask the bot to save it. See
-[Reusable credentials](https://allora-agent-flame.vercel.app/docs/bot-secrets.md).
+[Reusable credentials](https://allora.2bd.net/docs/bot-secrets.md).

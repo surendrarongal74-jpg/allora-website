@@ -5,7 +5,7 @@ everything on your own computer.
 
 ## Install
 
-See [https://allora-agent-flame.vercel.app/download/](https://allora-agent-flame.vercel.app/download/) for current builds. Desktop builds can also be produced from source
+See [https://allora.2bd.net/download/](https://allora.2bd.net/download/) for current builds. Desktop builds can also be produced from source
 in [https://github.com/surendrarongal74-jpg/allora-agent](https://github.com/surendrarongal74-jpg/allora-agent) (`apps/desktop`).
 
 ## Choose a server
@@ -46,7 +46,7 @@ files.
   restores it without asking again.
 
 Either way, the app asks **Allow bots to use this computer?** before access is granted. See
-[The bot's computer](https://allora-agent-flame.vercel.app/docs/computer.md#use-your-own-computer).
+[The bot's computer](https://allora.2bd.net/docs/computer.md#use-your-own-computer).
 
 > [!WARNING]
 > With **Use this Mac**, bots can run commands without asking. Don't choose it for a server other
@@ -83,7 +83,7 @@ The app checks for updates and downloads them in the background. When one is rea
 ## Dictation
 
 On a Mac, dictation uses the Mac's own speech recognition, so it works without a
-[voice provider](https://allora-agent-flame.vercel.app/docs/voice-and-calls.md). If you declined the permission prompt, allow ALLORA under
+[voice provider](https://allora.2bd.net/docs/voice-and-calls.md). If you declined the permission prompt, allow ALLORA under
 **Speech Recognition** and **Microphone** in System Settings.
 
 ## Shortcuts

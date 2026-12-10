@@ -25,13 +25,13 @@ asks you to take over. The header shows **Needs you**. Do the step, then choose 
 
 > [!TIP]
 > Want the bot to sign in by itself next time? Ask it to save the login. See
-> [Reusable credentials](https://allora-agent-flame.vercel.app/docs/bot-secrets.md).
+> [Reusable credentials](https://allora.2bd.net/docs/bot-secrets.md).
 
 ## Team or Private
 
 In the bot's settings under **Advanced**, **Computer** is **Team** or **Private**.
 
-- **Team** (the default): bots in the [space](https://allora-agent-flame.vercel.app/docs/spaces.md) share one Team Computer, with the same
+- **Team** (the default): bots in the [space](https://allora.2bd.net/docs/spaces.md) share one Team Computer, with the same
   files and installed tools. Each bot gets its own screen and browser, and sites you sign in to are
   carried over to the other bots.
 - **Private**: the bot gets a computer of its own. Use it when files or sign-ins must not be shared
@@ -71,7 +71,7 @@ see everything visible in the screenshot, including sensitive information on the
 If a run starts from an outside request or reads outside content, sharing a screenshot goes
 through approval and is blocked in Never ask mode.
 
-To have a bot react to files changing, use a [routine](https://allora-agent-flame.vercel.app/docs/routines.md) that watches a folder.
+To have a bot react to files changing, use a [routine](https://allora.2bd.net/docs/routines.md) that watches a folder.
 
 ## Fix a computer
 
@@ -87,14 +87,14 @@ where it can. Unsaved work is lost.
 
 ## Use your own computer
 
-In the [desktop app](https://allora-agent-flame.vercel.app/docs/desktop-app.md), bots can also run commands and use apps on the computer the
+In the [desktop app](https://allora.2bd.net/docs/desktop-app.md), bots can also run commands and use apps on the computer the
 app is installed on. Turn on **Let bots use this computer** in **Settings → Computers** under
 **Your devices**. This works with ALLORA Cloud, an HTTPS server you connect to, and a
 loopback server.
 Using apps on screen works on Mac and Windows; on a Mac, allow ALLORA under **Accessibility** and
 **Screen Recording** in System Settings.
 
-In every [approval mode](https://allora-agent-flame.vercel.app/docs/approvals.md), a bot asks before it first uses each app in a space, and
+In every [approval mode](https://allora.2bd.net/docs/approvals.md), a bot asks before it first uses each app in a space, and
 on a connected server before its first command there too, unless a Block rule refuses it. **Allow
 in this space** covers the rest of that space, in any chat. Bots use your apps only in chats you
 start with your own bots, never from routines or other people's messages.

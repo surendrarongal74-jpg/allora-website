@@ -193,7 +193,7 @@ Compose bot homes mount only their own subdirectory of the application volume us
 
 ## Configure and operate
 
-- [Configuration](https://allora-agent-flame.vercel.app/docs/self-host-configuration.md): how settings reach each service, run limits, the
+- [Configuration](https://allora.2bd.net/docs/self-host-configuration.md): how settings reach each service, run limits, the
   database and outbound proxies.
 - [Secrets](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/self-host-secrets.md): the required keys and how to keep them.
 - [Sign-in and accounts](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/self-host-accounts.md): who can sign up, [setting up a team](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/self-host-accounts.md#set-up-a-team),

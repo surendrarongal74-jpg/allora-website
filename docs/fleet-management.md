@@ -11,7 +11,7 @@ the Electron desktop app (which hosts the web UI) and mobile bot settings.
 
 - New bots start with it on, including bots created by another bot, duplicates and imported agents.
   Duplicates do not inherit this setting from the source bot. Existing bots keep their setting;
-  [**Import data**](https://allora-agent-flame.vercel.app/docs/account.md) restores the exported setting.
+  [**Import data**](https://allora.2bd.net/docs/account.md) restores the exported setting.
 - It is checked again each time a tool is called, so turning it off takes effect immediately.
 - Subagents get none of the bot management tools, not even `list_fleet`.
 

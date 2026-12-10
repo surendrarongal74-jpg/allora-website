@@ -111,7 +111,7 @@ preview again.
 
 ### 5. Submit to the marketplace
 
-1. Open [Submit a plugin](https://allora-agent-flame.vercel.app/plugins/submit/), also linked from Integrations.
+1. Open [Submit a plugin](https://allora.2bd.net/plugins/submit/), also linked from Integrations.
 2. Enter the public GitHub repository or folder URL and your email. Review the name and
    description from the manifest and fill in anything missing.
 3. Add reviewer notes if access requires an invitation or there is a particular action to try.
