@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { ArrowDownToLine, ArrowUpRight } from "lucide-react";
-import { APK_URL, SitePage, SiteSection, SOURCE_URL, hiddenPageHead } from "@/components/allora-site/site-page";
+import { APK_URL, APK_UPDATED, SitePage, SiteSection, SOURCE_URL, hiddenPageHead } from "@/components/allora-site/site-page";
 
 export const Route = createFileRoute("/download")({
   head: () => hiddenPageHead("Download", "Download the ALLORA app."),
@@ -15,6 +15,7 @@ function Download() {
         <a className="try-download" href={APK_URL} download>
           <ArrowDownToLine size={19} /> Download ALLORA APK <ArrowUpRight size={17} />
         </a>
+        <span className="try-note">Updated {APK_UPDATED}</span>
         <p className="site-note">
           Step-by-step install guide: <a href="/try">ALLORA for Android</a>.
         </p>
