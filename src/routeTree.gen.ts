@@ -10,14 +10,34 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as TryRouteImport } from './routes/try'
+import { Route as TermsRouteImport } from './routes/terms'
+import { Route as SupporterRouteImport } from './routes/supporter'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as RobotsDottxtRouteImport } from './routes/robots[.]txt'
+import { Route as PrivacyRouteImport } from './routes/privacy'
+import { Route as PrioritySupportRouteImport } from './routes/priority-support'
+import { Route as MoreRouteImport } from './routes/more'
+import { Route as IntegrationsRouteImport } from './routes/integrations'
+import { Route as DownloadRouteImport } from './routes/download'
 import { Route as AppRouteImport } from './routes/app'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as PluginsSubmitRouteImport } from './routes/plugins.submit'
+import { Route as DocsTroubleshootingRouteImport } from './routes/docs.troubleshooting'
+import { Route as DocsSelfHostRouteImport } from './routes/docs.self-host'
 
 const TryRoute = TryRouteImport.update({
   id: '/try',
   path: '/try',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TermsRoute = TermsRouteImport.update({
+  id: '/terms',
+  path: '/terms',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SupporterRoute = SupporterRouteImport.update({
+  id: '/supporter',
+  path: '/supporter',
   getParentRoute: () => rootRouteImport,
 } as any)
 const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
@@ -30,6 +50,31 @@ const RobotsDottxtRoute = RobotsDottxtRouteImport.update({
   path: '/robots.txt',
   getParentRoute: () => rootRouteImport,
 } as any)
+const PrivacyRoute = PrivacyRouteImport.update({
+  id: '/privacy',
+  path: '/privacy',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PrioritySupportRoute = PrioritySupportRouteImport.update({
+  id: '/priority-support',
+  path: '/priority-support',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MoreRoute = MoreRouteImport.update({
+  id: '/more',
+  path: '/more',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const IntegrationsRoute = IntegrationsRouteImport.update({
+  id: '/integrations',
+  path: '/integrations',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DownloadRoute = DownloadRouteImport.update({
+  id: '/download',
+  path: '/download',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const AppRoute = AppRouteImport.update({
   id: '/app',
   path: '/app',
@@ -40,43 +85,144 @@ const IndexRoute = IndexRouteImport.update({
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const PluginsSubmitRoute = PluginsSubmitRouteImport.update({
+  id: '/plugins/submit',
+  path: '/plugins/submit',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DocsTroubleshootingRoute = DocsTroubleshootingRouteImport.update({
+  id: '/docs/troubleshooting',
+  path: '/docs/troubleshooting',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DocsSelfHostRoute = DocsSelfHostRouteImport.update({
+  id: '/docs/self-host',
+  path: '/docs/self-host',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/app': typeof AppRoute
+  '/download': typeof DownloadRoute
+  '/integrations': typeof IntegrationsRoute
+  '/more': typeof MoreRoute
+  '/priority-support': typeof PrioritySupportRoute
+  '/privacy': typeof PrivacyRoute
   '/robots.txt': typeof RobotsDottxtRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/supporter': typeof SupporterRoute
+  '/terms': typeof TermsRoute
   '/try': typeof TryRoute
+  '/docs/self-host': typeof DocsSelfHostRoute
+  '/docs/troubleshooting': typeof DocsTroubleshootingRoute
+  '/plugins/submit': typeof PluginsSubmitRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/app': typeof AppRoute
+  '/download': typeof DownloadRoute
+  '/integrations': typeof IntegrationsRoute
+  '/more': typeof MoreRoute
+  '/priority-support': typeof PrioritySupportRoute
+  '/privacy': typeof PrivacyRoute
   '/robots.txt': typeof RobotsDottxtRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/supporter': typeof SupporterRoute
+  '/terms': typeof TermsRoute
   '/try': typeof TryRoute
+  '/docs/self-host': typeof DocsSelfHostRoute
+  '/docs/troubleshooting': typeof DocsTroubleshootingRoute
+  '/plugins/submit': typeof PluginsSubmitRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/app': typeof AppRoute
+  '/download': typeof DownloadRoute
+  '/integrations': typeof IntegrationsRoute
+  '/more': typeof MoreRoute
+  '/priority-support': typeof PrioritySupportRoute
+  '/privacy': typeof PrivacyRoute
   '/robots.txt': typeof RobotsDottxtRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/supporter': typeof SupporterRoute
+  '/terms': typeof TermsRoute
   '/try': typeof TryRoute
+  '/docs/self-host': typeof DocsSelfHostRoute
+  '/docs/troubleshooting': typeof DocsTroubleshootingRoute
+  '/plugins/submit': typeof PluginsSubmitRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/app' | '/robots.txt' | '/sitemap.xml' | '/try'
+  fullPaths:
+    | '/'
+    | '/app'
+    | '/download'
+    | '/integrations'
+    | '/more'
+    | '/priority-support'
+    | '/privacy'
+    | '/robots.txt'
+    | '/sitemap.xml'
+    | '/supporter'
+    | '/terms'
+    | '/try'
+    | '/docs/self-host'
+    | '/docs/troubleshooting'
+    | '/plugins/submit'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/app' | '/robots.txt' | '/sitemap.xml' | '/try'
-  id: '__root__' | '/' | '/app' | '/robots.txt' | '/sitemap.xml' | '/try'
+  to:
+    | '/'
+    | '/app'
+    | '/download'
+    | '/integrations'
+    | '/more'
+    | '/priority-support'
+    | '/privacy'
+    | '/robots.txt'
+    | '/sitemap.xml'
+    | '/supporter'
+    | '/terms'
+    | '/try'
+    | '/docs/self-host'
+    | '/docs/troubleshooting'
+    | '/plugins/submit'
+  id:
+    | '__root__'
+    | '/'
+    | '/app'
+    | '/download'
+    | '/integrations'
+    | '/more'
+    | '/priority-support'
+    | '/privacy'
+    | '/robots.txt'
+    | '/sitemap.xml'
+    | '/supporter'
+    | '/terms'
+    | '/try'
+    | '/docs/self-host'
+    | '/docs/troubleshooting'
+    | '/plugins/submit'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AppRoute: typeof AppRoute
+  DownloadRoute: typeof DownloadRoute
+  IntegrationsRoute: typeof IntegrationsRoute
+  MoreRoute: typeof MoreRoute
+  PrioritySupportRoute: typeof PrioritySupportRoute
+  PrivacyRoute: typeof PrivacyRoute
   RobotsDottxtRoute: typeof RobotsDottxtRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
+  SupporterRoute: typeof SupporterRoute
+  TermsRoute: typeof TermsRoute
   TryRoute: typeof TryRoute
+  DocsSelfHostRoute: typeof DocsSelfHostRoute
+  DocsTroubleshootingRoute: typeof DocsTroubleshootingRoute
+  PluginsSubmitRoute: typeof PluginsSubmitRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -86,6 +232,20 @@ declare module '@tanstack/react-router' {
       path: '/try'
       fullPath: '/try'
       preLoaderRoute: typeof TryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/terms': {
+      id: '/terms'
+      path: '/terms'
+      fullPath: '/terms'
+      preLoaderRoute: typeof TermsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/supporter': {
+      id: '/supporter'
+      path: '/supporter'
+      fullPath: '/supporter'
+      preLoaderRoute: typeof SupporterRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/sitemap.xml': {
@@ -102,6 +262,41 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof RobotsDottxtRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/privacy': {
+      id: '/privacy'
+      path: '/privacy'
+      fullPath: '/privacy'
+      preLoaderRoute: typeof PrivacyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/priority-support': {
+      id: '/priority-support'
+      path: '/priority-support'
+      fullPath: '/priority-support'
+      preLoaderRoute: typeof PrioritySupportRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/more': {
+      id: '/more'
+      path: '/more'
+      fullPath: '/more'
+      preLoaderRoute: typeof MoreRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/integrations': {
+      id: '/integrations'
+      path: '/integrations'
+      fullPath: '/integrations'
+      preLoaderRoute: typeof IntegrationsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/download': {
+      id: '/download'
+      path: '/download'
+      fullPath: '/download'
+      preLoaderRoute: typeof DownloadRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/app': {
       id: '/app'
       path: '/app'
@@ -116,15 +311,46 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/plugins/submit': {
+      id: '/plugins/submit'
+      path: '/plugins/submit'
+      fullPath: '/plugins/submit'
+      preLoaderRoute: typeof PluginsSubmitRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/docs/troubleshooting': {
+      id: '/docs/troubleshooting'
+      path: '/docs/troubleshooting'
+      fullPath: '/docs/troubleshooting'
+      preLoaderRoute: typeof DocsTroubleshootingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/docs/self-host': {
+      id: '/docs/self-host'
+      path: '/docs/self-host'
+      fullPath: '/docs/self-host'
+      preLoaderRoute: typeof DocsSelfHostRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AppRoute: AppRoute,
+  DownloadRoute: DownloadRoute,
+  IntegrationsRoute: IntegrationsRoute,
+  MoreRoute: MoreRoute,
+  PrioritySupportRoute: PrioritySupportRoute,
+  PrivacyRoute: PrivacyRoute,
   RobotsDottxtRoute: RobotsDottxtRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
+  SupporterRoute: SupporterRoute,
+  TermsRoute: TermsRoute,
   TryRoute: TryRoute,
+  DocsSelfHostRoute: DocsSelfHostRoute,
+  DocsTroubleshootingRoute: DocsTroubleshootingRoute,
+  PluginsSubmitRoute: PluginsSubmitRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
