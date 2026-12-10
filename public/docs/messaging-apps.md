@@ -66,7 +66,7 @@ workspace or linked its DMs. It answers anyone else in the workspace, including 
 apps, the way it answers a group chat. When a bot answering in a Slack channel needs approval, it
 posts a link in the thread where its owner can approve or decline.
 
-A [routine](https://allora-agent-flame.vercel.app/docs/routines.md) can also start from a **Slack message**.
+A [routine](https://allora.2bd.net/docs/routines.md) can also start from a **Slack message**.
 
 ## Telegram
 

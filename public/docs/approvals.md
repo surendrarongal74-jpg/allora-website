@@ -21,7 +21,7 @@ Open **Settings → Approvals** and pick a **Mode**:
 
 The mode works the same in a routine and in a chat app you linked as in the app itself.
 
-**Auto** needs an **Approval model**, set in **Settings → Models**. See [Models](https://allora-agent-flame.vercel.app/docs/models.md).
+**Auto** needs an **Approval model**, set in **Settings → Models**. See [Models](https://allora.2bd.net/docs/models.md).
 
 > [!TIP]
 > Start with **Ask** or **Auto**. As you approve the same action again and again, choose
@@ -41,7 +41,7 @@ get a notification when a bot is waiting on you, if notifications are on in the 
 An approval card from a run nobody is watching, such as a routine, a webhook or another bot's
 message, expires after 30 minutes by default. The bot doesn't do that action and says so in its
 reply. `UNATTENDED_APPROVAL_EXPIRE_AFTER_MS` changes that window for the whole deployment (see
-[configuration](https://allora-agent-flame.vercel.app/docs/self-host-configuration.md)); a card from a chat someone is in stays open until answered.
+[configuration](https://allora.2bd.net/docs/self-host-configuration.md)); a card from a chat someone is in stays open until answered.
 
 ## Allow and Block lists
 
@@ -102,5 +102,5 @@ the total the page shows; only a wallet's single-use card holds the shop to the 
 
 ## Per space
 
-Approval settings are account defaults that every [space](https://allora-agent-flame.vercel.app/docs/spaces.md) follows. To give one space
+Approval settings are account defaults that every [space](https://allora.2bd.net/docs/spaces.md) follows. To give one space
 different rules, open its settings and choose **Customize** next to **Approvals**.

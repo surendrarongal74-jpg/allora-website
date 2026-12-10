@@ -32,7 +32,7 @@ title menu and Settings on mobile.
 
 **Settings → Vault** lists the API keys and website logins your bots can use. Protected values
 show only after you confirm it's you.
-You can add one, replace its value, or remove it. See [Reusable credentials](https://allora-agent-flame.vercel.app/docs/bot-secrets.md).
+You can add one, replace its value, or remove it. See [Reusable credentials](https://allora.2bd.net/docs/bot-secrets.md).
 
 ## Organizations
 
@@ -43,7 +43,7 @@ organization you're in; open it to switch to another or choose **New organizatio
 
 To bring your team in, open **Members** there (on mobile, the **Organization** row under
 **Account**, then **Organization settings**), enter an email and choose **Invite**. Each person
-gets a private space of their own; [share a space](https://allora-agent-flame.vercel.app/docs/spaces.md#share-a-space) to work together.
+gets a private space of their own; [share a space](https://allora.2bd.net/docs/spaces.md#share-a-space) to work together.
 The owner and admins invite people, change roles and remove members.
 
 ## Usage
@@ -63,14 +63,14 @@ In **Settings → General**:
 - **Import data** loads an export, for example to move between two ALLORA servers
   (private per-member chats are restored for bots you created).
 - **Import an agent** brings in an OpenClaw, Hermes, ChatGPT, Grok Bot or ALLORA `.zip` export. See
-  [Import an agent](https://allora-agent-flame.vercel.app/docs/import-an-agent.md).
+  [Import an agent](https://allora.2bd.net/docs/import-an-agent.md).
 - **Delete account** emails you a code, then permanently deletes your account and data.
 
 ## Billing
 
 ALLORA is free and open source. There are no paid plans or credits: you bring your own model
 provider key or [model subscription](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/model-subscriptions.md), and your provider's billing applies.
-If you want to support the project, see [Supporter](https://allora-agent-flame.vercel.app/supporter/).
+If you want to support the project, see [Supporter](https://allora.2bd.net/supporter/).
 
 > [!NOTE]
-> A self-hosted server has no billing. See [Self-hosting](https://allora-agent-flame.vercel.app/docs/self-host.md).
+> A self-hosted server has no billing. See [Self-hosting](https://allora.2bd.net/docs/self-host.md).

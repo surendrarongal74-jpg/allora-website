@@ -4,7 +4,7 @@ Chat with your bots, answer their questions, watch their computers and take call
 
 ## Install
 
-- Android: download the APK from [https://allora-agent-flame.vercel.app/download/](https://allora-agent-flame.vercel.app/download/).
+- Android: download the APK from [https://allora.2bd.net/download/](https://allora.2bd.net/download/).
 - iPhone and iPad: there is no ALLORA App Store build yet.
 
 You can also choose **Get the mobile app** from the account menu in the web or desktop app.
@@ -29,11 +29,11 @@ servers from the inbox title menu or Settings. See
 ## What you can do
 
 - Chat with bots and groups, attach photos, files or camera shots, and talk instead of typing.
-- Answer questions and [approvals](https://allora-agent-flame.vercel.app/docs/approvals.md), and save credentials a bot asks for.
+- Answer questions and [approvals](https://allora.2bd.net/docs/approvals.md), and save credentials a bot asks for.
 - Open a bot's profile to see its **Computer** and settings, or go to **Routines** to
-  [create or edit a routine](https://allora-agent-flame.vercel.app/docs/routines.md#on-mobile).
+  [create or edit a routine](https://allora.2bd.net/docs/routines.md#on-mobile).
 - Take control of a bot's computer, with an on-screen keyboard.
-- Call a bot, or answer when a bot calls you. See [Voice and calls](https://allora-agent-flame.vercel.app/docs/voice-and-calls.md).
+- Call a bot, or answer when a bot calls you. See [Voice and calls](https://allora.2bd.net/docs/voice-and-calls.md).
 - Connect apps, manage skills, models, voice, approvals, chat apps and your vault from Settings.
 - Export a bot or group chat as a Markdown file from the bot's profile or group settings.
 - On Android, turn on **Let bots read app usage** under **This phone** in Settings to ask a bot how
@@ -48,8 +48,8 @@ Turn off **Haptics** in Settings if you don't want touch feedback.
 
 ## What stays on web and desktop
 
-- [Teach a task](https://allora-agent-flame.vercel.app/docs/skills.md#teach-a-task-by-showing-it).
-- [Using your own computer](https://allora-agent-flame.vercel.app/docs/desktop-app.md) with bots.
+- [Teach a task](https://allora.2bd.net/docs/skills.md#teach-a-task-by-showing-it).
+- [Using your own computer](https://allora.2bd.net/docs/desktop-app.md) with bots.
 
 ## Notifications
 

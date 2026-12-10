@@ -7,7 +7,7 @@ export const Route = createFileRoute("/docs/troubleshooting")({
 });
 
 const prompt = `Help me troubleshoot ALLORA using this guide:
-https://allora-agent-flame.vercel.app/docs/troubleshooting/
+https://allora.2bd.net/docs/troubleshooting/
 
 Error code: <code from the relevant section>
 App version: <version>

@@ -24,7 +24,7 @@ you can edit or delete them.
 ## Shared memory
 
 Some things every bot should know, such as your name, your company, or how you like reports
-written. Those go in **Shared memory**: every bot in the [space](https://allora-agent-flame.vercel.app/docs/spaces.md) reads these notes and
+written. Those go in **Shared memory**: every bot in the [space](https://allora.2bd.net/docs/spaces.md) reads these notes and
 keeps them up to date.
 
 Find it in **Settings → Memory**, on the web, desktop and mobile apps.
@@ -116,4 +116,4 @@ items wait behind **Show more**, where you can reopen them, and the bot can stil
 
 ## Memory across spaces
 
-Memory never crosses [spaces](https://allora-agent-flame.vercel.app/docs/spaces.md). A bot in one space can't read notes from another.
+Memory never crosses [spaces](https://allora.2bd.net/docs/spaces.md). A bot in one space can't read notes from another.

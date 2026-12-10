@@ -29,7 +29,7 @@ skills in one action.
 ## Bots save skills too
 
 After a multi-step task, ask the bot to "save that as a skill". It writes the skill so it, and your
-other bots, can repeat the task next time. A skill a bot saves stays in the [space](https://allora-agent-flame.vercel.app/docs/spaces.md) it
+other bots, can repeat the task next time. A skill a bot saves stays in the [space](https://allora.2bd.net/docs/spaces.md) it
 was made in.
 
 ## Teach a task by showing it

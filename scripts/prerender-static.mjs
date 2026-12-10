@@ -5,7 +5,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 const outDir = path.resolve(process.argv[2] || "dist/static");
-const ORIGIN = "https://allora-agent-flame.vercel.app";
+const ORIGIN = "https://allora.2bd.net";
 const routes = [
   "/", "/try", "/more/", "/plugins/submit/", "/integrations/", "/terms/", "/privacy/",
   "/supporter/", "/priority-support/", "/docs/self-host/", "/docs/troubleshooting/", "/download/",

@@ -18,26 +18,26 @@ work must stay apart: a client, a side project, or personal life.
 
 Nothing crosses between spaces unless you allow it:
 
-- Chats, files and [memory](https://allora-agent-flame.vercel.app/docs/memory.md).
-- The Team Computer and every bot's [computer](https://allora-agent-flame.vercel.app/docs/computer.md).
-- [App connections](https://allora-agent-flame.vercel.app/docs/integrations.md).
-- [Saved credentials](https://allora-agent-flame.vercel.app/docs/bot-secrets.md), when the space keeps its own.
+- Chats, files and [memory](https://allora.2bd.net/docs/memory.md).
+- The Team Computer and every bot's [computer](https://allora.2bd.net/docs/computer.md).
+- [App connections](https://allora.2bd.net/docs/integrations.md).
+- [Saved credentials](https://allora.2bd.net/docs/bot-secrets.md), when the space keeps its own.
 - Skills a bot saves.
 
 A bot messages your other bots only inside its own space. **Allow cross-space bot communication**
-in a bot's settings only affects bots linked to [chat apps](https://allora-agent-flame.vercel.app/docs/messaging-apps.md); see
-[Bots asking other bots](https://allora-agent-flame.vercel.app/docs/groups.md#bots-asking-other-bots).
+in a bot's settings only affects bots linked to [chat apps](https://allora.2bd.net/docs/messaging-apps.md); see
+[Bots asking other bots](https://allora.2bd.net/docs/groups.md#bots-asking-other-bots).
 
 ## What follows you everywhere
 
-Your account settings apply in every space: [models](https://allora-agent-flame.vercel.app/docs/models.md), [voice](https://allora-agent-flame.vercel.app/docs/voice-and-calls.md),
-[approvals](https://allora-agent-flame.vercel.app/docs/approvals.md) and your credentials vault. Skills, MCP servers and plugins you add are
+Your account settings apply in every space: [models](https://allora.2bd.net/docs/models.md), [voice](https://allora.2bd.net/docs/voice-and-calls.md),
+[approvals](https://allora.2bd.net/docs/approvals.md) and your credentials vault. Skills, MCP servers and plugins you add are
 available in all your spaces too, unless you narrow them with **Available in**.
 
 ## Share a space
 
 Open the space's **Settings** and choose **Invite** next to **Members**. People in your
-[organization](https://allora-agent-flame.vercel.app/docs/account.md#organizations) are listed there to add at once. For anyone else,
+[organization](https://allora.2bd.net/docs/account.md#organizations) are listed there to add at once. For anyone else,
 choose **Invite by email** or **Copy invite link**. A link works once and expires after 7 days. To
 stop links you sent but nobody has used, choose **⋯** next to **Invite**, then
 **Cancel open invites** (on iOS and Android it is a row under the members list).
@@ -99,6 +99,6 @@ with **Customize**. **Use defaults** goes back to your account settings.
 Space owners can also lock one model for every bot in the space, stop members from creating bots,
 and limit which apps, MCP servers and capabilities the space may use. Under **Bots → Export** (web
 and desktop), you can export selected bots or whole groups as a `.zip` archive to restore later
-through [Import an agent](https://allora-agent-flame.vercel.app/docs/import-an-agent.md#from-allora).
+through [Import an agent](https://allora.2bd.net/docs/import-an-agent.md#from-allora).
 
 **Delete space** removes the space and its bots. This can't be undone.
