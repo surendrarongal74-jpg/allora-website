@@ -18,9 +18,12 @@ function displayName(slug: string) {
 function Integrations() {
   // Read on the client only: this page is prerendered once and serves every ?app= slug.
   const [slug, setSlug] = useState<string | null>(null);
+  const [claim, setClaim] = useState<string | null>(null);
   useEffect(() => {
-    const value = new URLSearchParams(window.location.search).get("app")?.trim() ?? "";
+    const params = new URLSearchParams(window.location.search);
+    const value = params.get("app")?.trim() ?? "";
     setSlug(value.replace(/[^a-zA-Z0-9._-]/g, "").slice(0, 80));
+    setClaim(params.get("claim"));
   }, []);
   const name = slug ? displayName(slug) : null;
 
@@ -34,6 +37,16 @@ function Integrations() {
           : "Bots work in the apps you already use. Connect one from the app and approve the sign-in it sends you."
       }
     >
+      {claim === "confirmed" ? (
+        <p className="site-pill" role="status">
+          Thanks, your email is confirmed. We'll review the claim and reply by email.
+        </p>
+      ) : null}
+      {claim === "expired" ? (
+        <p className="site-pill" role="status">
+          This confirmation link has expired. Submit the claim again from <a href="/plugins/submit/">Submit a plugin</a>.
+        </p>
+      ) : null}
       {slug ? (
         <p className="site-pill">
           Integration ID: <code>{slug}</code>
