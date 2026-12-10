@@ -1,0 +1,76 @@
+# Account and billing
+
+Manage your sign-in, preferences, data and plan.
+
+Open **Settings** from the account menu (your avatar at the bottom of the sidebar).
+
+## Preferences
+
+**Settings → General** holds your name, **Appearance** (light, dark or system), **Sidebar density**,
+**Language** and **Timezone**. Routines run on your timezone.
+
+Under **Advanced**:
+
+- **Send with Enter**: on by default on desktop, off on touch devices.
+- **Stream replies**: show replies as they're written.
+- **Show tool activity**: list the tools a bot used under its reply. Off by default.
+- **Load web images automatically**: show images from outside sites in chat.
+
+When you open an outside link from a chat, ALLORA asks first. Choose **Always open** for a site you
+trust; those sites are listed under **Trusted sites**, where you can remove them.
+
+## Sign-in and security
+
+Under **Security** you can **Change password** and **Add passkey** to sign in with your device
+instead of a password. Some actions, such as exporting data, ask you to confirm it's you first.
+
+You can stay signed in to multiple accounts at once (up to 10 on web and desktop) and switch
+between accounts and saved servers from the account menu on web and desktop, or from the inbox
+title menu and Settings on mobile.
+
+## Credentials
+
+**Settings → Vault** lists the API keys and website logins your bots can use. Protected values
+show only after you confirm it's you.
+You can add one, replace its value, or remove it. See [Reusable credentials](https://allora-agent-flame.vercel.app/docs/bot-secrets.md).
+
+## Organizations
+
+Keep work and personal use apart, each with its own bots and billing. The account menu names the
+organization you're in; open it to switch to another or choose **New organization** (on mobile, the
+**Organization** row under **Account**). Rename or delete the current one in
+**Settings → Organization**; deleting one cancels its plan and removes its bots and data.
+
+To bring your team in, open **Members** there (on mobile, the **Organization** row under
+**Account**, then **Organization settings**), enter an email and choose **Invite**. Each person
+gets a private space of their own; [share a space](https://allora-agent-flame.vercel.app/docs/spaces.md#share-a-space) to work together.
+The owner and admins invite people, change roles and remove members.
+
+## Usage
+
+On web and desktop, **Settings → Usage** shows runs, tokens and cost by model, along with
+remaining allowance and reset times for connected ChatGPT and Claude subscriptions (with a refresh
+button per connection). On mobile, **Settings** shows a **Usage** summary and subscription
+allowances under **Account**. For a breakdown by model, type `/` at the start of a draft
+in a bot chat and choose **Settings: Usage**.
+
+## Your data
+
+In **Settings → General**:
+
+- **Export data** downloads a zip of your account: every space's chats, files and bot workspaces,
+  including your private per-member chats and memory in shared spaces.
+- **Import data** loads an export, for example to move between two ALLORA servers
+  (private per-member chats are restored for bots you created).
+- **Import an agent** brings in an OpenClaw, Hermes, ChatGPT, Grok Bot or ALLORA `.zip` export. See
+  [Import an agent](https://allora-agent-flame.vercel.app/docs/import-an-agent.md).
+- **Delete account** emails you a code, then permanently deletes your account and data.
+
+## Billing
+
+ALLORA is free and open source. There are no paid plans or credits: you bring your own model
+provider key or [model subscription](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/model-subscriptions.md), and your provider's billing applies.
+If you want to support the project, see [Supporter](https://allora-agent-flame.vercel.app/supporter/).
+
+> [!NOTE]
+> A self-hosted server has no billing. See [Self-hosting](https://allora-agent-flame.vercel.app/docs/self-host.md).
