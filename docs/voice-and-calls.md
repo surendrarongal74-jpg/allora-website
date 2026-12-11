@@ -63,7 +63,7 @@ missed call shows **Call back** in the chat.
 When phone calls are enabled on your server, a bot can phone US and Canadian businesses on your
 behalf: navigating menus, waiting on hold and speaking through your voice connection. Every call
 asks for your approval first and shows a live transcript card in the chat where you can message
-the bot while it's on the line. See [Phone calls](https://github.com/surendrarongal74-jpg/allora-agent/tree/main/docs) for server setup.
+the bot while it's on the line. See Phone calls for server setup.
 
 ## On mobile
 
@@ -82,4 +82,4 @@ the Action button on Apple Watch Ultra to open a chosen bot and start listening.
 
 ## Join a meeting
 
-Open **Meetings** in a bot chat to send the bot to Zoom, Google Meet, or a Microsoft Teams work meeting and get a speaker-labeled transcript. See [Meetings](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/meetings.md) to join a call, find the transcript, and ask about it.
+Open **Meetings** in a bot chat to send the bot to Zoom, Google Meet, or a Microsoft Teams work meeting and get a speaker-labeled transcript. See Meetings to join a call, find the transcript, and ask about it.

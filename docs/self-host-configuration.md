@@ -143,8 +143,8 @@ reload.
 
 Not deleted by this setting: run records (task prompts and errors), files and
 screenshots bots stored, memory a bot saved, the quoted excerpt a reply keeps of the message it
-answers, messages copied into a connected chat app, and the [audit log](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/self-host-audit-log.md#retention),
-which has its own retention. Deleted history cannot be restored from the app; [backups](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/self-host-backups.md)
+answers, messages copied into a connected chat app, and the audit log,
+which has its own retention. Deleted history cannot be restored from the app; backups
 keep it for their own retention.
 
 ## Database roles
@@ -259,7 +259,7 @@ listener is reached entirely through an authenticated, encrypted tunnel such as 
 The published-images stack publishes the web app on `127.0.0.1:5173` and the API on
 `127.0.0.1:3100`; set `RAKAZO_WEB_PORT` or `RAKAZO_API_PORT` to use other host ports.
 For LAN access, set `RAKAZO_WEB_BIND` as described in
-[Connecting a phone on the same network](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/self-host-clients.md#connecting-a-phone-on-the-same-network).
+Connecting a phone on the same network.
 
 ## Outbound proxy
 
@@ -284,7 +284,7 @@ every tunnel on the checked address.
 RAKAZO_PROXY_CONNECT_BY_HOSTNAME_HOSTS=api.example.com,*.downloads.example.com
 ```
 
-For mirrors of the installer and images, see [restricted networks](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/self-host-restricted-network.md).
+For mirrors of the installer and images, see restricted networks.
 
 ## Protected sign-in for shared logins
 

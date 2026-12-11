@@ -45,7 +45,7 @@ The **+** in **Integrations** adds tools that aren't in the catalog:
 
 - **MCP server**: any remote MCP server at an HTTPS address. **Browse MCP servers** searches a public
   directory of them. A self-hosted server can also run local (stdio) MCP servers, which an admin
-  adds; see [Tools and integrations](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/self-host-integrations.md).
+  adds; see Tools and integrations.
 - **OpenAPI** and **GraphQL**: point at an API's description and the bot can call it.
 - **Executor**: a tool gateway you sign in to with your Executor account. For a self-hosted
   Executor, change the URL to its own `/mcp` address.

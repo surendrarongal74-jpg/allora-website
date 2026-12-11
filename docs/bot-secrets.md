@@ -16,7 +16,7 @@ For example, the bot can request:
 }
 ```
 
-The value is encrypted in Postgres `vault_credentials`. Once `content-encryption migrate` has given its vault a key, it is under the [content encryption](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/content-encryption.md#how-it-works) keys (AES-256-GCM bound to the item, its owner and its vault): `migrate` moves existing items, and later saves use the key while content encryption is on. Saves made before the vault has a key, or while content encryption is off, use the deployment's `ENCRYPTION_KEY` (AES-256-GCM with record-bound authentication); with Infisical, new saves go to Infisical. Only the run's user can submit a reusable credential. It belongs to that user and survives later runs. By default it sits in the user's account vault, which every Space uses; a Space where the user keeps its own credentials has a separate vault that starts empty, so they have to be saved there again, and no other Space can read it. It is deleted when its owner is deleted, and a Space's own vault is also deleted with its Space. Names, destinations and authentication configuration are metadata; `list_secrets` returns those fields without values. No hosted credential service or prebuilt connector is required.
+The value is encrypted in Postgres `vault_credentials`. Once `content-encryption migrate` has given its vault a key, it is under the content encryption keys (AES-256-GCM bound to the item, its owner and its vault): `migrate` moves existing items, and later saves use the key while content encryption is on. Saves made before the vault has a key, or while content encryption is off, use the deployment's `ENCRYPTION_KEY` (AES-256-GCM with record-bound authentication); with Infisical, new saves go to Infisical. Only the run's user can submit a reusable credential. It belongs to that user and survives later runs. By default it sits in the user's account vault, which every Space uses; a Space where the user keeps its own credentials has a separate vault that starts empty, so they have to be saved there again, and no other Space can read it. It is deleted when its owner is deleted, and a Space's own vault is also deleted with its Space. Names, destinations and authentication configuration are metadata; `list_secrets` returns those fields without values. No hosted credential service or prebuilt connector is required.
 
 The bot uses `secret_request` to ask the backend to decrypt and inject the credential:
 
@@ -67,9 +67,9 @@ A command variable is redacted from command output in its plain, base64 and URL-
 
 Command variables are managed in the same Vault as other reusable credentials. Open the saved variable in the Vault to see its exact environment variable name.
 
-On a deployment with a [credential proxy](https://github.com/surendrarongal74-jpg/allora-agent/tree/main/docs), a bot can keep its API keys there instead: its shell commands then reach APIs through the proxy, which adds the keys, and the vault holds only the proxy's agent credential.
+On a deployment with a credential proxy, a bot can keep its API keys there instead: its shell commands then reach APIs through the proxy, which adds the keys, and the vault holds only the proxy's agent credential.
 
-Each variable a command is sent with is recorded as a use of it (`credential.used` in the [audit log](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/self-host-audit-log.md#what-is-recorded)) and listed in its item's activity: once per variable each time a run starts or resumes, however many commands that run then runs, and once per variable for each check of a [routine](https://allora.2bd.net/docs/routines.md#when-something-changes) that watches a command. The record never holds the value, and has no site, since a shell is not one. A command that is refused, or that never reaches the computer, is not a use, and neither is a run reading the variables when it starts in order to hide them from its output. A variable a bot may not use (see Managing the vault) is neither exported to its commands nor recorded.
+Each variable a command is sent with is recorded as a use of it (`credential.used` in the audit log) and listed in its item's activity: once per variable each time a run starts or resumes, however many commands that run then runs, and once per variable for each check of a [routine](https://allora.2bd.net/docs/routines.md#when-something-changes) that watches a command. The record never holds the value, and has no site, since a shell is not one. A command that is refused, or that never reaches the computer, is not a use, and neither is a run reading the variables when it starts in order to hide them from its output. A variable a bot may not use (see Managing the vault) is neither exported to its commands nor recorded.
 
 ## Saved website logins
 
@@ -223,7 +223,7 @@ again later counts what was saved as already saved. Each login it adds is a new 
 you add yourself, and is audited as `credential.created`. As with every vault event, a shared
 Space's organization names the login only when you are a full member of it. A guest's full record
 of an item in their account vault goes to the organization they own; one in the Space's vault is
-recorded only in the Space (see the [audit log](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/self-host-audit-log.md#what-is-recorded)). An
+recorded only in the Space (see the audit log). An
 item's activity lists its 20 latest uses as the audit log records them, one for each item and site
 each time a run starts or resumes and one for each check of a routine, not one for each field
 typed: a login, card or code a page may have typed, an API key a request may have carried, and a

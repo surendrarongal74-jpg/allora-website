@@ -4,7 +4,7 @@ Message your bots from Microsoft Teams, Slack, Telegram, WhatsApp, iMessage, SMS
 Replies return to the same chat app.
 
 **Settings → Messaging** shows the chat apps configured on your server. Self-hosted operators
-set them up using the [messaging setup guide](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/self-host-integrations.md#messaging-apps).
+set them up using the messaging setup guide.
 
 | Chat app         | Direct messages        | Groups and channels                             |
 | ---------------- | ---------------------- | ----------------------------------------------- |
@@ -51,7 +51,7 @@ choose one bot for everyone. Teams channels and group chats are not supported.
 If installation says **Permissions needed**, ask your administrator to check that the app is
 allowed for your account. Developer Portal previews also need **Upload custom apps** enabled in
 your effective Teams app setup policy. Policy changes can take a few hours; see the
-[Teams setup guide](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/self-host-integrations.md#microsoft-teams).
+Teams setup guide.
 
 ## Slack
 
@@ -78,7 +78,7 @@ For groups, follow the privacy-mode instructions below.
 ## iMessage, RCS, SMS and WhatsApp
 
 Send the link code to the number supplied by your server operator. When a server configures
-[Linq messaging](https://github.com/surendrarongal74-jpg/allora-agent/tree/main/docs), Messaging settings offers one-tap links on phones and a QR
+Linq messaging, Messaging settings offers one-tap links on phones and a QR
 code on web and desktop to link iMessage, RCS, SMS or WhatsApp. SMS and WhatsApp are direct-message
 only. For iMessage, ask your operator whether the configured connection supports personal group
 linking. Some shared numbers require you to message first before the bot can reply.

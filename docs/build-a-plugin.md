@@ -4,7 +4,7 @@
 
 Host your tools, describe the connection in two JSON files, then publish them in a public
 GitHub repository. ALLORA reads the plugin files; it never runs code from the repository.
-Start with the [MCP server example](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/examples/plugins/mcp-server/README.md).
+Start with the MCP server example.
 
 ### 1. Host your server
 
@@ -126,7 +126,7 @@ There is no submission API; use the form or email allorasupport@gmail.com.
 
 ## Skills-only plugins
 
-For a plugin without tools, copy the [hello world example](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/examples/plugins/hello-world/README.md).
+For a plugin without tools, copy the hello world example.
 Keep `plugin.json` and at least one `skills/<name>/SKILL.md`; omit `mcp.json`. Publish and
 preview it through the same GitHub flow, choose **Add**, then try the skill with a bot.
 Submit through the same marketplace form.

@@ -1,17 +1,15 @@
 # Self-hosting ALLORA
 
 Run the API, worker, web app, database and bot computers on a machine you control.
-ALLORA is free and open source (Apache-2.0), built on the open-source Rakazo project. Source: [https://github.com/surendrarongal74-jpg/allora-agent](https://github.com/surendrarongal74-jpg/allora-agent).
+ALLORA is free and open source (Apache-2.0), built on the open-source Rakazo project.
 
 The signed-in product is a long-running API, a Graphile Worker, Postgres, and a computer provider (Docker supervisor, E2B, Daytona, CreateOS, or Boat). It is not a static site. The marketing site in `apps/www` can be hosted separately.
-
-English | [简体中文](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/zh-CN/self-host.md)
 
 ## Hosting platforms
 
 ALLORA does not publish one-click marketplace images; use one of these.
 
-- Railway: see the [Railway setup guide](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/infra/railway/README.md).
+- Railway: see the Railway setup guide.
 - Any Linux VM or VPS: use Docker Compose below, or the cloud-init file further down.
 
 ## What you need
@@ -22,8 +20,8 @@ ALLORA does not publish one-click marketplace images; use one of these.
 - Docker Engine 26 or newer with the Compose plugin, curl and OpenSSL. On Linux, running the
   installer as root installs Docker for you. Nothing else is needed for the published images.
 - A model: an OpenRouter key, a connection added in the app after signup, or a model server you
-  run yourself ([models](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/self-host-models.md)).
-- For a public host, a domain and TLS ([production deployment](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/self-host-production.md)).
+  run yourself (models).
+- For a public host, a domain and TLS (production deployment).
 
 ## Published images (no checkout)
 
@@ -39,7 +37,7 @@ bash install-images.sh
 The installer downloads `docker-compose.images.yml` and `.env.images.example`, creates `.env` with
 random secrets, then pulls and starts the images. It preserves an existing `.env` when rerun. For
 the installer secret list, non-reuse rules, and recovery, see
-[Self-host secrets checklist](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/self-host-secrets.md). To customize the public URL, image tag, or
+Self-host secrets checklist. To customize the public URL, image tag, or
 optional providers before startup, run `bash install-images.sh --prepare-only`, edit `.env`, then
 run `bash install-images.sh`. Flags may be combined in either order: `--prepare-only`, `--local`.
 When `RAKAZO_IMAGE_TAG` is a release such as `v0.8.0`, the installer downloads the Compose files
@@ -53,13 +51,13 @@ Compose stack requires `SANDBOX_SUPERVISOR_TOKEN` for every provider; leave it e
 
 Optional: set `OPENROUTER_API_KEY` or connect a model in the UI after signup. Claude Pro or Max
 and eligible ChatGPT plans connect with their own sign-in in **Settings → Models**
-([model subscriptions](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/model-subscriptions.md)). Other providers,
-local models and approvals are covered in [models](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/self-host-models.md).
+(model subscriptions). Other providers,
+local models and approvals are covered in models.
 
 The example defaults to `latest`, which follows stable releases only. Every publish is multi-arch
 (`amd64` + `arm64`), so arm64 hosts need no special tag. A stable release must exist; setup never
 falls back to a main build. Automatic updates are disabled by default; opt in to
-[scheduled stable updates](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/self-host-upgrading.md#scheduled-stable-updates) if desired.
+scheduled stable updates if desired.
 
 Open [http://127.0.0.1:5173](http://127.0.0.1:5173). Signup never grants server-administration permissions. Put TLS in front of `:5173` for a public host and set the three public origins to
 that HTTPS URL.
@@ -82,7 +80,7 @@ app.example.com {
 
 Open **Agent computer** on a bot, or send a message that uses the desktop, to see
 the local Docker computer. For in-stack Caddy plus remote E2B computers, use the
-[production Compose](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/self-host-production.md#public-single-vm-deployment) path and `infra/compose/Caddyfile.prod`
+production Compose path and `infra/compose/Caddyfile.prod`
 instead of this host proxy.
 
 ### From a Docker panel
@@ -95,7 +93,7 @@ https://raw.githubusercontent.com/surendrarongal74-jpg/allora-agent/main/infra/c
 ```
 
 It is the images Compose file with one addition: on first start, a one-shot `secrets` service
-generates every secret the installer would ([secrets checklist](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/self-host-secrets.md)) into the
+generates every secret the installer would (secrets checklist) into the
 `secrets` volume. Later starts reuse them and never replace one. Each service gets a copy of only
 the secrets it uses. A value you set as an environment variable in the panel always wins over the
 generated one, so set it before the first start or not at all: a changed database password or
@@ -121,13 +119,13 @@ secrets: `docker compose exec api sh /run/rakazo-secrets/start node dist/cli/adm
 ### Restricted networks / mirror downloads
 
 If the installer, Compose downloads, or image pulls are blocked, use the
-[restricted-network guide](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/self-host-restricted-network.md) for mirror settings and local files.
+restricted-network guide for mirror settings and local files.
 
 ## Any VPS: paste user data
 
 Hosts such as DigitalOcean, Vultr, Akamai (Linode), Hetzner and Hostinger take a cloud-init
 "user data" script when you create a server. Create an Ubuntu 22.04 or newer server of the
-[size above](#what-you-need), paste [`infra/cloud-init/user-data.yaml`](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/infra/cloud-init/user-data.yaml)
+[size above](#what-you-need), paste `infra/cloud-init/user-data.yaml`
 into that field, and ALLORA installs itself into `/opt/rakazo` on first boot with no SSH.
 `/var/log/cloud-init-output.log` shows progress.
 
@@ -179,7 +177,7 @@ Do not publish Postgres on a public interface.
 
 ## Local (source checkout)
 
-Same as the README quick start: `.env` from `.env.example`, `pnpm sandbox:build`, `pnpm dev`, then the URL it prints ([http://127.0.0.1:5173](http://127.0.0.1:5173) by default, or `http://localhost:5173` — both loopback hosts are trusted). Electron: `pnpm --filter @rakazo/desktop dev` while that stack is up, choosing **Existing instance** with that address. The desktop app's **This computer** option manages a separate local stack, using port 45173 by default so it can run alongside `pnpm dev`. If that port is occupied, the app selects and remembers another loopback port. All desktop traffic uses the web origin. That server is only reachable from the same computer, so phones can't connect to it; see [Desktop "This computer" servers](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/self-host-clients.md#desktop-this-computer-servers).
+Same as the README quick start: `.env` from `.env.example`, `pnpm sandbox:build`, `pnpm dev`, then the URL it prints ([http://127.0.0.1:5173](http://127.0.0.1:5173) by default, or `http://localhost:5173` — both loopback hosts are trusted). Electron: `pnpm --filter @rakazo/desktop dev` while that stack is up, choosing **Existing instance** with that address. The desktop app's **This computer** option manages a separate local stack, using port 45173 by default so it can run alongside `pnpm dev`. If that port is occupied, the app selects and remembers another loopback port. All desktop traffic uses the web origin. That server is only reachable from the same computer, so phones can't connect to it; see Desktop "This computer" servers.
 
 On Apple silicon Macs with macOS 26 or later, builds that include a server bundle can run this stack without Docker. Fresh setups use this path, downloading the server and computer runtime as needed. Existing Docker setups are offered a move while Docker is running; **Keep Docker** preserves the Docker path. Moving copies the bots and data and stops the old Docker stack without removing it. The Docker-free server stops when the desktop app quits.
 
@@ -195,35 +193,35 @@ Compose bot homes mount only their own subdirectory of the application volume us
 
 - [Configuration](https://allora.2bd.net/docs/self-host-configuration.md): how settings reach each service, run limits, the
   database and outbound proxies.
-- [Secrets](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/self-host-secrets.md): the required keys and how to keep them.
-- [Sign-in and accounts](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/self-host-accounts.md): who can sign up, [setting up a team](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/self-host-accounts.md#set-up-a-team),
+- Secrets: the required keys and how to keep them.
+- Sign-in and accounts: who can sign up, setting up a team,
   email, SSO, passkeys and passwords.
-- [Models](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/self-host-models.md): model providers, local models, approvals, media generation and
+- Models: model providers, local models, approvals, media generation and
   voice.
-- [Tools and integrations](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/self-host-integrations.md): web search, memory, MCP servers,
+- Tools and integrations: web search, memory, MCP servers,
   messaging apps, cloud coding agents and payments.
-- [Bot email addresses](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/self-host-inbound-email.md): an address for each bot, so mail you
+- Bot email addresses: an address for each bot, so mail you
   forward or CC to it starts its routines.
-- [Webhooks on a private network](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/self-host-webhooks.md): receive webhooks while the app stays
+- Webhooks on a private network: receive webhooks while the app stays
   on your tailnet, LAN or VPN.
-- [Computer providers](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/self-host-sandbox-providers.md) and
-  [Docker computers](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/self-host-docker-computers.md): where bot computers run and how they are
+- Computer providers and
+  Docker computers: where bot computers run and how they are
   limited.
-- [Kubernetes / k3s installation](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/self-host-kubernetes.md): a staged single-node recipe,
-  computer isolation and login-gate troubleshooting ([한국어](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/ko-KR/self-host-kubernetes.md)).
-- [Storage and encryption](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/self-host-storage.md): content encryption, object storage and upload
+- Kubernetes / k3s installation: a staged single-node recipe,
+  computer isolation and login-gate troubleshooting (한국어).
+- Storage and encryption: content encryption, object storage and upload
   limits.
-- [Production deployment](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/self-host-production.md): a public single-VM install with automatic
+- Production deployment: a public single-VM install with automatic
   HTTPS.
-- [Backup and restore](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/self-host-backups.md) and [upgrading](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/self-host-upgrading.md).
-- [Logs and monitoring](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/self-host-observability.md): logs, error reports, traces, security events
+- Backup and restore and upgrading.
+- Logs and monitoring: logs, error reports, traces, security events
   and alerts.
-- [Audit log](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/self-host-audit-log.md): who did what in each organization, retention, export
+- Audit log: who did what in each organization, retention, export
   and SIEM forwarding.
-- [Apps and clients](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/self-host-clients.md): mobile and desktop apps, push, client updates and web
+- Apps and clients: mobile and desktop apps, push, client updates and web
   page settings.
-- [Billing](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/self-host-billing.md): optional Stripe plans and model credits.
-- [Restricted networks](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/self-host-restricted-network.md): mirrors when downloads are blocked.
+- Billing: optional Stripe plans and model credits.
+- Restricted networks: mirrors when downloads are blocked.
 
 ## Admin commands
 
@@ -236,12 +234,12 @@ docker compose --env-file .env -f docker-compose.images.yml exec api \
 ```
 
 `bot webhook-key` gives a bot that has no webhook key a new one and prints its webhook URL
-(the [published webhook address](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/self-host-webhooks.md) when there is one, else `API_URL`, +
+(the published webhook address when there is one, else `API_URL`, +
 `/api/v1/bots/<bot-id>/webhook`) and the key. When the bot already has one, it
 prints only the URL; `--rotate` replaces the key, and the old one stops working. `--json` prints
 one line, `{"botId","url","key","created"}`, for piping into another program so the key stays
 out of chat and logs. Each new key is recorded as a `credential.changed`
-[security event](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/self-host-observability.md#security-events) with `by: operator`.
+security event with `by: operator`.
 
 ### Pausing a Space
 
@@ -282,7 +280,7 @@ The highest unexpired named tier applies while the organization uses its own API
 active subscription or subscription awaiting billing recovery. Omitting the tier uses the original
 Standard access grant.
 
-Reset an account's password (without needing email delivery) with `node dist/cli/admin.js account password-reset <email|userId> [--stdin | --generate] [--json]`. It prompts privately on a terminal by default, reads a piped password with `--stdin`, or creates and prints a random password with `--generate`. It revokes active sessions, paired devices and page apps, and records an operator `auth.password.changed` event. See [Reset a password without email](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/self-host-accounts.md#reset-a-password-without-email).
+Reset an account's password (without needing email delivery) with `node dist/cli/admin.js account password-reset <email|userId> [--stdin | --generate] [--json]`. It prompts privately on a terminal by default, reads a piped password with `--stdin`, or creates and prints a random password with `--generate`. It revokes active sessions, paired devices and page apps, and records an operator `auth.password.changed` event. See Reset a password without email.
 
 Run these from the API container. Omit `--confirm` to preview the target and action.
 
@@ -304,7 +302,7 @@ node dist/cli/admin.js billing refund person@example.test EXAMPLE-0001 --confirm
 
 ## Reporting a problem
 
-Attach a diagnostics report to a [self-host issue](https://github.com/surendrarongal74-jpg/allora-agent/issues):
+Attach a diagnostics report when you email allorasupport@gmail.com:
 
 ```bash
 docker compose -f docker-compose.images.yml exec api node dist/cli/diagnostics.js
