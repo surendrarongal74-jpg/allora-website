@@ -5,10 +5,13 @@ export const OG_IMAGE = `${SITE_URL}/assets/world/allora-desktop-poster.png`;
 export const LOGO_URL = `${SITE_URL}/assets/brand/allora-mascot.png`;
 export const PRODUCT_HUNT_URL = "https://www.producthunt.com/products/allora-3";
 export const SUPPORT_EMAIL = "allorasupport@gmail.com";
+export const LINKEDIN_URL = "https://www.linkedin.com/in/allora-agent-5710a3442/";
+export const INSTAGRAM_URL = "https://www.instagram.com/allora_agent?lqvp=Zml4Y2dlMTd1djQz";
+export const SAME_AS = [PRODUCT_HUNT_URL, LINKEDIN_URL, INSTAGRAM_URL];
 
-export const HOME_TITLE = "ALLORA – Free Open-Source AI Agent With Its Own Computer";
+export const HOME_TITLE = "ALLORA – Free-to-Use AI Agent With Its Own Computer";
 export const HOME_DESCRIPTION =
-  "ALLORA is a free, open-source personal AI agent with its own computer. It researches, codes, browses and automates your work. Try it free or get the Android app.";
+  "ALLORA is a free-to-use personal AI agent with its own computer. It researches, codes, browses and automates your work. Try it free or get the Android app.";
 
 /** Absolute canonical URL for a site path ("/", "/try", "/more/"). */
 export function canonicalUrl(path: string) {
@@ -70,10 +73,11 @@ export function homeJsonLd() {
       "@context": "https://schema.org",
       "@type": "Organization",
       name: SITE_NAME,
+      description: HOME_DESCRIPTION,
       url: `${SITE_URL}/`,
       logo: LOGO_URL,
       email: SUPPORT_EMAIL,
-      sameAs: [PRODUCT_HUNT_URL],
+      sameAs: SAME_AS,
     },
     {
       "@context": "https://schema.org",
@@ -92,6 +96,7 @@ export function homeJsonLd() {
         { "@type": "Offer", price: "0", priceCurrency: "INR" },
         { "@type": "Offer", price: "0", priceCurrency: "USD" },
       ],
+      sameAs: SAME_AS,
       publisher: { "@type": "Organization", name: SITE_NAME, url: `${SITE_URL}/` },
     },
     {
@@ -104,4 +109,37 @@ export function homeJsonLd() {
       })),
     },
   ];
+}
+
+export type Faq = { q: string; a: string }[];
+
+export function faqJsonLd(faq: Faq) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faq.map(({ q, a }) => ({
+      "@type": "Question",
+      name: q,
+      acceptedAnswer: { "@type": "Answer", text: a },
+    })),
+  };
+}
+
+/** Head for a landing page: full custom title, description, canonical, og/twitter tags and FAQ JSON-LD. */
+export function landingHead(title: string, description: string, path: string, faq: Faq) {
+  return seoHead(title, description, path, [
+    { property: "og:type", content: "website" },
+    { "script:ld+json": faqJsonLd(faq) },
+    {
+      "script:ld+json": {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        name: title,
+        description,
+        url: canonicalUrl(path),
+        isPartOf: { "@type": "WebSite", name: SITE_NAME, url: `${SITE_URL}/` },
+        about: { "@type": "SoftwareApplication", name: "ALLORA AI Agent", operatingSystem: "Android, Web", applicationCategory: "ProductivityApplication", offers: { "@type": "Offer", price: "0", priceCurrency: "USD" } },
+      },
+    },
+  ]);
 }

@@ -9,6 +9,7 @@ const ORIGIN = "https://allora.2bd.net";
 const routes = [
   "/", "/try", "/more/", "/plugins/submit/", "/integrations/", "/terms/", "/privacy/",
   "/supporter/", "/priority-support/", "/docs/self-host/", "/docs/troubleshooting/", "/download/",
+  "/free-ai-agent/", "/ai-agent-for-android/", "/manus-alternative/",
 ];
 
 const server = (await import(pathToFileURL(path.resolve("dist/server/server.js")).href)).default;
@@ -37,7 +38,7 @@ fs.copyFileSync(path.join(outDir, "index.html"), path.join(outDir, "404.html"));
 // Console verification file come from public/).
 fs.writeFileSync(path.join(outDir, "CNAME"), new URL(ORIGIN).hostname);
 fs.writeFileSync(path.join(outDir, ".nojekyll"), "");
-for (const f of ["robots.txt", "sitemap.xml"]) {
+for (const f of ["robots.txt", "sitemap.xml", "llms.txt", "llms-full.txt", "googlef9e701bd5d974c1f.html"]) {
   if (!fs.existsSync(path.join(outDir, f))) throw new Error(`missing ${f} in static output`);
 }
 process.exit(0);

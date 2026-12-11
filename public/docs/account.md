@@ -68,7 +68,7 @@ In **Settings → General**:
 
 ## Billing
 
-ALLORA is free and open source. There are no paid plans or credits: you bring your own model
+ALLORA is free to use. There are no paid plans or credits: you bring your own model
 provider key or model subscription, and your provider's billing applies.
 If you want to support the project, see [Supporter](https://allora.2bd.net/supporter/).
 

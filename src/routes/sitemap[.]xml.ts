@@ -4,6 +4,7 @@ import { SITE_URL } from "@/lib/seo";
 // Every indexable page. Keep in sync with public/sitemap.xml (served by the static gh-pages build).
 const PAGES = [
   "/", "/try", "/download/", "/integrations/", "/docs/self-host/", "/docs/troubleshooting/",
+  "/free-ai-agent/", "/ai-agent-for-android/", "/manus-alternative/",
   "/more/", "/plugins/submit/", "/supporter/", "/priority-support/", "/privacy/", "/terms/",
 ];
 

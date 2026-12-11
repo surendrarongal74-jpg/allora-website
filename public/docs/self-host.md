@@ -1,7 +1,7 @@
 # Self-hosting ALLORA
 
 Run the API, worker, web app, database and bot computers on a machine you control.
-ALLORA is free and open source (Apache-2.0), built on the open-source Rakazo project.
+ALLORA is free to use (Apache-2.0 licence), built on the Rakazo project.
 
 The signed-in product is a long-running API, a Graphile Worker, Postgres, and a computer provider (Docker supervisor, E2B, Daytona, CreateOS, or Boat). It is not a static site. The marketing site in `apps/www` can be hosted separately.
 

@@ -12,7 +12,7 @@ function Terms() {
     <SitePage eyebrow="TERMS" title={<>Terms of <em>use.</em></>} intro="Last updated 10 December 2026. Plain-language terms for the ALLORA app and this website.">
       <SiteSection title="1. What ALLORA is">
         <p>
-          ALLORA is a free, open-source personal AI agent app, built on the open-source Rakazo project and released
+          ALLORA is a free-to-use personal AI agent app, built on the Rakazo project and released
           under the <a href="https://www.apache.org/licenses/LICENSE-2.0" target="_blank" rel="noreferrer">Apache License 2.0</a>.
           Your use of the code is governed by that license.
         </p>

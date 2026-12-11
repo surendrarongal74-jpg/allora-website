@@ -3,7 +3,7 @@ import { pageHead } from "@/lib/seo";
 import { SitePage, SiteSection, SUPPORT_EMAIL } from "@/components/allora-site/site-page";
 
 export const Route = createFileRoute("/docs/self-host")({
-  head: () => pageHead("Self-Hosting Guide", "Run the free, open-source ALLORA AI agent on a server you control. Step-by-step guide to self-hosting ALLORA.", "/docs/self-host/"),
+  head: () => pageHead("Self-Hosting Guide", "Run the free-to-use ALLORA AI agent on a server you control. Step-by-step guide to self-hosting ALLORA.", "/docs/self-host/"),
   component: SelfHost,
 });
 
@@ -30,7 +30,7 @@ function SelfHost() {
         <pre className="site-code">{install}</pre>
         <p>
           The installer downloads the Compose file, creates <code>.env</code> with random secrets, then pulls and
-          starts the containers. It uses the published images of the open-source Rakazo project that ALLORA is built
+          starts the containers. It uses the published images of the Rakazo project that ALLORA is built
           on. Open <code>http://127.0.0.1:5173</code> and create your account.
         </p>
         <p>

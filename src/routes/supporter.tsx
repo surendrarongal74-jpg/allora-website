@@ -4,7 +4,7 @@ import { Mail } from "lucide-react";
 import { SitePage, SiteSection, SUPPORT_EMAIL } from "@/components/allora-site/site-page";
 
 export const Route = createFileRoute("/supporter")({
-  head: () => pageHead("Support ALLORA", "Ways to support ALLORA, a free and open-source personal AI agent, and help keep it free for everyone.", "/supporter/"),
+  head: () => pageHead("Support ALLORA", "Ways to support ALLORA, a free-to-use personal AI agent, and help keep it free for everyone.", "/supporter/"),
   component: Supporter,
 });
 
@@ -13,7 +13,7 @@ function Supporter() {
     <SitePage
       eyebrow="SUPPORTER"
       title={<>Support <em>ALLORA.</em></>}
-      intro="ALLORA is free and open source, and free to self-host. If it's useful to you, here's how you can help it grow."
+      intro="ALLORA is free to use, and free to self-host. If it's useful to you, here's how you can help it grow."
     >
       <SiteSection title="Become a supporter">
         <p>

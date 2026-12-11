@@ -5,7 +5,7 @@ import { Send } from "lucide-react";
 import { SitePage, SiteSection, SUPPORT_EMAIL } from "@/components/allora-site/site-page";
 
 export const Route = createFileRoute("/plugins/submit")({
-  head: () => pageHead("Submit a Plugin", "Submit a plugin or MCP server to ALLORA, the open-source AI agent, or claim your app's ALLORA integration page.", "/plugins/submit/"),
+  head: () => pageHead("Submit a Plugin", "Submit a plugin or MCP server to ALLORA, the free-to-use AI agent, or claim your app's ALLORA integration page.", "/plugins/submit/"),
   component: SubmitPlugin,
 });
 
