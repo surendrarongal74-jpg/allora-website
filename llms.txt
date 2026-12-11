@@ -1,0 +1,44 @@
+# ALLORA
+
+> ALLORA is a free-to-use personal AI agent with its own computer. Each agent has a browser, a terminal and files, so it can research the web, write and run code, browse websites, manage files and automate work. It is available as an Android app and a web app, and can also be self-hosted. Website: https://allora.2bd.net/
+
+ALLORA is not related to the Allora Network blockchain project. It is an independent personal AI agent app.
+
+## Key features
+
+- Its own computer: browser, terminal and file system for every agent
+- Research, writing, coding and building small sites and tools
+- Works in Telegram, Slack, WhatsApp, GitHub, Gmail and 1,400+ other apps
+- Routines: tasks that run on a schedule
+- Memory, skills, plugins and MCP servers
+- Approvals: choose what the agent may do alone and what it must ask about first
+- Android app and web app; self-hosting with Docker
+- ALLORA Pay: a free-to-use UPI payment gateway with 0% commission
+
+## Pricing
+
+ALLORA is free to use. There are no paid plans, subscriptions or credits. You connect your own AI model provider key (for example OpenRouter) or a model subscription, and that provider's own billing applies.
+
+## Main pages
+
+- [Home](https://allora.2bd.net/): overview of the ALLORA AI agent and FAQ
+- [Download / try ALLORA](https://allora.2bd.net/try): get the Android app (APK)
+- [Free AI agent](https://allora.2bd.net/free-ai-agent/): what a free AI agent app can do and how ALLORA stays free to use
+- [AI agent for Android](https://allora.2bd.net/ai-agent-for-android/): the ALLORA AI agent app for Android
+- [Manus alternative](https://allora.2bd.net/manus-alternative/): a fair comparison of ALLORA and Manus
+- [Integrations](https://allora.2bd.net/integrations/): connecting apps and MCP servers
+- [Self-hosting guide](https://allora.2bd.net/docs/self-host/): run ALLORA on your own server
+- [Troubleshooting](https://allora.2bd.net/docs/troubleshooting/)
+- [Resources](https://allora.2bd.net/more/)
+
+## Docs
+
+- [Getting started (Markdown)](https://allora.2bd.net/docs.md)
+- [Full overview for AI assistants](https://allora.2bd.net/llms-full.txt)
+
+## Contact
+
+- Email: allorasupport@gmail.com
+- Product Hunt: https://www.producthunt.com/products/allora-3
+- LinkedIn: https://www.linkedin.com/in/allora-agent-5710a3442/
+- Instagram: https://www.instagram.com/allora_agent

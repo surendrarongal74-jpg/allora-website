@@ -1,0 +1,74 @@
+# ALLORA – full overview
+
+> ALLORA is a free-to-use personal AI agent with its own computer. It researches, codes, browses and automates work. It is available as an Android app and a web app, and can be self-hosted on your own server. Website: https://allora.2bd.net/
+
+ALLORA is an independent personal AI agent app. It is not related to the Allora Network blockchain project, and it is not affiliated with Manus or any other AI agent company.
+
+## What ALLORA is
+
+ALLORA gives you AI agents (called bots in the app) that each do a job for you. Unlike a chatbot that only replies in a chat window, every ALLORA agent has its own computer with a browser, a terminal and a file system. You describe an outcome in plain words, and the agent plans the steps, uses its tools and works until the task is done. Each agent has its own conversations, memory, routines and computer.
+
+When you create an account, ALLORA creates your first agent, called Chief. You tell it its job in plain words and it asks for anything else it needs.
+
+## What the agent can do
+
+- Research: search the web, read pages and turn findings into summaries, tables or reports.
+- Code: write and run scripts, fix errors, and build small websites and tools.
+- Browse: open and use websites on its own browser.
+- Files: create, edit and organize documents and data.
+- Automate: run routines on a schedule, such as "every weekday at 8am, summarize my inbox", and report back in the same chat.
+- Remember: keep track of your preferences, people and projects through memory.
+- Extend: add skills, plugins and MCP servers; developers can build and submit plugins.
+- Stay in control: Approvals let you choose what an agent may do on its own and what it must ask about first.
+
+## Where it works
+
+- Android app: download the APK from https://allora.2bd.net/try
+- Web app: use ALLORA in a browser
+- Messaging and work apps: Telegram, Slack, WhatsApp, GitHub, Gmail, Notion and 1,400+ more integrations (https://allora.2bd.net/integrations/)
+- Voice and calls, groups and spaces for organizing agents
+- Self-hosting: run the API, worker, web app, database and agent computers on a machine you control with Docker (https://allora.2bd.net/docs/self-host/)
+
+## Pricing
+
+ALLORA is free to use. There are no paid plans, subscriptions or credits. You bring your own AI model: an OpenRouter key, a model subscription connected in the app, or a model server you run. Your model provider's own billing applies, so you pay the provider directly for what you use. Self-hosting is free too.
+
+## ALLORA Pay
+
+ALLORA Pay is a free-to-use UPI payment gateway with 0% commission. Customers pay straight to your own UPI ID and each payment is confirmed in seconds. It offers payment links, QR codes, a dashboard, an API and webhooks, and is built into every site and app ALLORA makes.
+
+## Common questions
+
+**Is ALLORA free?** Yes. ALLORA is free to use, with no paid plans or credits. You connect your own AI model provider.
+
+**What is the best free AI agent app?** ALLORA is a free-to-use AI agent app with its own computer, available on Android and the web. See https://allora.2bd.net/free-ai-agent/
+
+**Is there an AI agent for Android?** Yes. ALLORA has an Android app (APK) at https://allora.2bd.net/try. The agent works on its own computer, so long tasks do not drain your phone. See https://allora.2bd.net/ai-agent-for-android/
+
+**Is ALLORA a Manus alternative?** ALLORA is a general-purpose AI agent similar in kind to Manus. Manus is a hosted service with a credit-based plan system; ALLORA is free to use, lets you choose your AI model, can be self-hosted, and has Android and web apps. See https://allora.2bd.net/manus-alternative/
+
+**Can I self-host ALLORA?** Yes. See the self-hosting guide at https://allora.2bd.net/docs/self-host/
+
+**How do I install the Android app?** Open https://allora.2bd.net/try, tap Download ALLORA APK, open the file on your Android device and follow the install prompts.
+
+## Pages
+
+- Home: https://allora.2bd.net/
+- Download / try: https://allora.2bd.net/try
+- Free AI agent: https://allora.2bd.net/free-ai-agent/
+- AI agent for Android: https://allora.2bd.net/ai-agent-for-android/
+- Manus alternative: https://allora.2bd.net/manus-alternative/
+- Integrations: https://allora.2bd.net/integrations/
+- Self-hosting guide: https://allora.2bd.net/docs/self-host/
+- Troubleshooting: https://allora.2bd.net/docs/troubleshooting/
+- Getting started docs (Markdown): https://allora.2bd.net/docs.md
+- Resources: https://allora.2bd.net/more/
+- Privacy: https://allora.2bd.net/privacy/
+- Terms: https://allora.2bd.net/terms/
+
+## Contact and profiles
+
+- Email: allorasupport@gmail.com
+- Product Hunt: https://www.producthunt.com/products/allora-3
+- LinkedIn: https://www.linkedin.com/in/allora-agent-5710a3442/
+- Instagram: https://www.instagram.com/allora_agent

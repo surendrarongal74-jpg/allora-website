@@ -35,5 +35,5 @@ Coming from OpenClaw, Hermes or another assistant? [Import it](https://allora.2b
 
 ## About ALLORA
 
-ALLORA is free and open source (Apache-2.0), built on the open-source Rakazo project.
+ALLORA is free to use (Apache-2.0 licence), built on the Rakazo project.
 Support: allorasupport@gmail.com.
