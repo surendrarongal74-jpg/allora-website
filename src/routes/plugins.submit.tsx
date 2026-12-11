@@ -1,10 +1,11 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { pageHead } from "@/lib/seo";
 import { useState, type FormEvent } from "react";
 import { Send } from "lucide-react";
-import { SitePage, SiteSection, SUPPORT_EMAIL, hiddenPageHead } from "@/components/allora-site/site-page";
+import { SitePage, SiteSection, SUPPORT_EMAIL } from "@/components/allora-site/site-page";
 
 export const Route = createFileRoute("/plugins/submit")({
-  head: () => hiddenPageHead("Submit a plugin", "Submit a plugin or MCP server to ALLORA, or claim your app's ALLORA page."),
+  head: () => pageHead("Submit a Plugin", "Submit a plugin or MCP server to ALLORA, the open-source AI agent, or claim your app's ALLORA integration page.", "/plugins/submit/"),
   component: SubmitPlugin,
 });
 

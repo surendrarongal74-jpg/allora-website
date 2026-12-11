@@ -1,9 +1,10 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { pageHead } from "@/lib/seo";
 import { Mail } from "lucide-react";
-import { SitePage, SiteSection, SUPPORT_EMAIL, hiddenPageHead } from "@/components/allora-site/site-page";
+import { SitePage, SiteSection, SUPPORT_EMAIL } from "@/components/allora-site/site-page";
 
 export const Route = createFileRoute("/priority-support")({
-  head: () => hiddenPageHead("Priority support", "Help running your self-hosted ALLORA server."),
+  head: () => pageHead("Priority Support", "Get priority help running your self-hosted ALLORA AI agent server, directly from the ALLORA team.", "/priority-support/"),
   component: PrioritySupport,
 });
 

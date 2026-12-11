@@ -1,9 +1,10 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { pageHead } from "@/lib/seo";
 import { ArrowDownToLine, ArrowUpRight } from "lucide-react";
-import { APK_URL, APK_UPDATED, SitePage, SiteSection, SOURCE_URL, hiddenPageHead } from "@/components/allora-site/site-page";
+import { APK_URL, APK_UPDATED, SitePage, SiteSection, SOURCE_URL } from "@/components/allora-site/site-page";
 
 export const Route = createFileRoute("/download")({
-  head: () => hiddenPageHead("Download", "Download the ALLORA app."),
+  head: () => pageHead("Download", "Download the free ALLORA AI agent app. Get the Android APK, or build the desktop and iOS apps from the open-source code.", "/download/"),
   component: Download,
 });
 

@@ -33,4 +33,11 @@ for (const r of routes) {
 }
 // Existing deploys serve the home page as 404.html; keep that behaviour.
 fs.copyFileSync(path.join(outDir, "index.html"), path.join(outDir, "404.html"));
+// GitHub Pages: custom domain + serve files as-is (robots.txt, sitemap.xml and the Search
+// Console verification file come from public/).
+fs.writeFileSync(path.join(outDir, "CNAME"), new URL(ORIGIN).hostname);
+fs.writeFileSync(path.join(outDir, ".nojekyll"), "");
+for (const f of ["robots.txt", "sitemap.xml"]) {
+  if (!fs.existsSync(path.join(outDir, f))) throw new Error(`missing ${f} in static output`);
+}
 process.exit(0);

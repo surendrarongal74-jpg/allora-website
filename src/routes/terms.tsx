@@ -1,8 +1,9 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { SitePage, SiteSection, SOURCE_URL, SUPPORT_EMAIL, hiddenPageHead } from "@/components/allora-site/site-page";
+import { pageHead } from "@/lib/seo";
+import { SitePage, SiteSection, SOURCE_URL, SUPPORT_EMAIL } from "@/components/allora-site/site-page";
 
 export const Route = createFileRoute("/terms")({
-  head: () => hiddenPageHead("Terms", "Terms for using the ALLORA app and website."),
+  head: () => pageHead("Terms of Use", "Terms for using the ALLORA AI agent app and the allora.2bd.net website.", "/terms/"),
   component: Terms,
 });
 

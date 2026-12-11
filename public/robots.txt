@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://allora.2bd.net/sitemap.xml

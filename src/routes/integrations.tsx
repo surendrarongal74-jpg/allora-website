@@ -1,9 +1,10 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { pageHead } from "@/lib/seo";
 import { useEffect, useState } from "react";
-import { SitePage, SiteSection, SUPPORT_EMAIL, hiddenPageHead } from "@/components/allora-site/site-page";
+import { SitePage, SiteSection, SUPPORT_EMAIL } from "@/components/allora-site/site-page";
 
 export const Route = createFileRoute("/integrations")({
-  head: () => hiddenPageHead("Integrations", "Connect apps and MCP servers to your ALLORA bots."),
+  head: () => pageHead("Integrations", "Connect the ALLORA AI agent to Gmail, Slack, GitHub, Notion and 1,400+ apps and MCP servers so your bots work where you do.", "/integrations/"),
   component: Integrations,
 });
 

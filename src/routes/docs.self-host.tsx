@@ -1,8 +1,9 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { SitePage, SiteSection, SOURCE_URL, SUPPORT_EMAIL, hiddenPageHead } from "@/components/allora-site/site-page";
+import { pageHead } from "@/lib/seo";
+import { SitePage, SiteSection, SOURCE_URL, SUPPORT_EMAIL } from "@/components/allora-site/site-page";
 
 export const Route = createFileRoute("/docs/self-host")({
-  head: () => hiddenPageHead("Self-hosting", "Run ALLORA on a server you control."),
+  head: () => pageHead("Self-Hosting Guide", "Run the free, open-source ALLORA AI agent on a server you control. Step-by-step guide to self-hosting ALLORA.", "/docs/self-host/"),
   component: SelfHost,
 });
 

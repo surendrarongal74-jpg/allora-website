@@ -1,9 +1,10 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { pageHead } from "@/lib/seo";
 import { ArrowUpRight } from "lucide-react";
-import { SitePage, hiddenPageHead } from "@/components/allora-site/site-page";
+import { SitePage } from "@/components/allora-site/site-page";
 
 export const Route = createFileRoute("/more")({
-  head: () => hiddenPageHead("More", "Resources, policies and help for ALLORA."),
+  head: () => pageHead("Resources", "Guides, policies and help for ALLORA, the free open-source AI agent: self-hosting, troubleshooting, privacy, terms and support.", "/more/"),
   component: More,
 });
 

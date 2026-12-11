@@ -1,8 +1,9 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { SitePage, SiteSection, SOURCE_URL, SUPPORT_EMAIL, hiddenPageHead } from "@/components/allora-site/site-page";
+import { pageHead } from "@/lib/seo";
+import { SitePage, SiteSection, SOURCE_URL, SUPPORT_EMAIL } from "@/components/allora-site/site-page";
 
 export const Route = createFileRoute("/docs/troubleshooting")({
-  head: () => hiddenPageHead("Troubleshooting", "Causes and fixes for errors shown in ALLORA."),
+  head: () => pageHead("Troubleshooting", "Causes and fixes for errors you may see in the ALLORA AI agent app, plus a ready-made prompt to troubleshoot with your agent.", "/docs/troubleshooting/"),
   component: Troubleshooting,
 });
 

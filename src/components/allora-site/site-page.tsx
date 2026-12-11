@@ -8,22 +8,6 @@ export const APK_URL = "https://github.com/surendrarongal74-jpg/allora-agent/rel
 export const APK_UPDATED = "Dec 10, 2026";
 const mascot = "/assets/brand/allora-mascot.png";
 
-/**
- * Head for the quiet resource pages. They are reachable only from the small "More" link in the
- * home page footer: never in the nav or the sitemap, and never indexed.
- */
-export function hiddenPageHead(title: string, description: string) {
-  return {
-    meta: [
-      { title: `${title} — ALLORA` },
-      { name: "description", content: description },
-      { name: "robots", content: "noindex, nofollow" },
-      { property: "og:title", content: `${title} — ALLORA` },
-      { property: "og:description", content: description },
-    ],
-  };
-}
-
 export function SitePage({
   eyebrow,
   title,
@@ -39,7 +23,7 @@ export function SitePage({
     <main className="try-page site-page">
       <header className="v2-nav try-nav">
         <a className="v2-brand" href="/" aria-label="ALLORA home">
-          <img src={mascot} alt="" />
+          <img src={mascot} alt="ALLORA AI agent mascot" />
           <span>ALLORA</span>
         </a>
         <a className="try-back" href="/">
@@ -56,7 +40,7 @@ export function SitePage({
       <div className="site-body">{children}</div>
       <footer className="try-footer">
         <a className="v2-brand" href="/">
-          <img src={mascot} alt="" />
+          <img src={mascot} alt="ALLORA AI agent mascot" />
           <span>ALLORA</span>
         </a>
         <span>

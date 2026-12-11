@@ -1,8 +1,9 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { SitePage, SiteSection, SUPPORT_EMAIL, hiddenPageHead } from "@/components/allora-site/site-page";
+import { pageHead } from "@/lib/seo";
+import { SitePage, SiteSection, SUPPORT_EMAIL } from "@/components/allora-site/site-page";
 
 export const Route = createFileRoute("/privacy")({
-  head: () => hiddenPageHead("Privacy and AI data sharing", "What ALLORA shares with AI providers, when, and how to control it."),
+  head: () => pageHead("Privacy and AI Data Sharing", "What the ALLORA AI agent shares with AI providers, when it shares it, and how you stay in control of your data.", "/privacy/"),
   component: Privacy,
 });
 
