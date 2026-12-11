@@ -17,12 +17,13 @@ import { reportHiggsfieldError } from "../lib/higgsfield-error-reporting";
 // repo by the marketplace meta API and read at BUILD time — no runtime fetch.
 // Editing it via the app settings UI rewrites this file and redeploys the app.
 import appMetaJson from "../app-meta.json";
+import { SITE_URL, SITE_NAME, HOME_TITLE, HOME_DESCRIPTION } from "../lib/seo";
 
 declare const __HF_DESIGN_INSPECTOR__: boolean;
 
 // Built-in defaults for any field that isn't set in app-meta.json.
-const DEFAULT_TITLE = "ALLORA — Your ideas deserve an agent";
-const DEFAULT_DESCRIPTION = "A personal AI agent ecosystem to help you think, research, create and move work forward.";
+const DEFAULT_TITLE = HOME_TITLE;
+const DEFAULT_DESCRIPTION = HOME_DESCRIPTION;
 
 type AppMeta = {
   og_title?: string | null;
@@ -70,7 +71,9 @@ function toOwnAssetUrl(value: string | null | undefined): string | null {
 function buildHead(meta: AppMeta) {
   const title = meta.og_title ?? DEFAULT_TITLE;
   const description = meta.og_description ?? DEFAULT_DESCRIPTION;
-  const ogImage = toOwnAssetUrl(meta.og_image_url);
+  // Social crawlers need absolute image URLs: resolve own assets against the canonical domain.
+  const ownImage = toOwnAssetUrl(meta.og_image_url);
+  const ogImage = ownImage && ownImage.startsWith("/") ? SITE_URL + ownImage : ownImage;
   const favicon = toOwnAssetUrl(meta.favicon_url);
   const ogVideo = toOwnAssetUrl(meta.og_video_url);
 
@@ -84,6 +87,11 @@ function buildHead(meta: AppMeta) {
       { property: "og:title", content: title },
       { property: "og:description", content: description },
       { property: "og:type", content: "website" },
+      { property: "og:site_name", content: SITE_NAME },
+      { name: "robots", content: "index, follow" },
+      { name: "theme-color", content: "#f47735" },
+      { name: "twitter:title", content: title },
+      { name: "twitter:description", content: description },
       { name: "twitter:card", content: ogImage ? "summary_large_image" : "summary" },
 
       ...(ogImage
