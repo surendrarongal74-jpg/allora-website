@@ -2,7 +2,6 @@ import type { ReactNode } from "react";
 import { ArrowLeft } from "lucide-react";
 
 export const SUPPORT_EMAIL = "allorasupport@gmail.com";
-export const SOURCE_URL = "https://github.com/surendrarongal74-jpg/allora-agent";
 export const APK_URL = "https://github.com/surendrarongal74-jpg/allora-agent/releases/download/android/allora.apk";
 /** Date the current APK build finished (shown next to the download buttons). */
 export const APK_UPDATED = "Dec 10, 2026";

@@ -56,7 +56,7 @@ and your computers run on ALLORA's machines again the next time they start. If B
 sign-in, Settings shows **Sign in to Boat again**.
 
 On a self-hosted server, the operator turns this on first. See
-[Computer providers](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/self-host-sandbox-providers.md#signing-in-instead-of-pasting-keys).
+Computer providers.
 
 ## Files
 

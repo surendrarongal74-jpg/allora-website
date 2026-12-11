@@ -24,7 +24,7 @@ Connected providers are listed under **Providers** and are available in every [s
 You can connect the same provider more than once; the bot model picker lists each connection's
 models separately and runs the bot on the connection you pick.
 
-Have a ChatGPT, Claude, OpenCode, or other plan? See [Model subscriptions](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/model-subscriptions.md)
+Have a ChatGPT, Claude, OpenCode, or other plan? See Model subscriptions
 for connection options, separate API billing, and provider restrictions.
 
 > [!NOTE]

@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { pageHead } from "@/lib/seo";
-import { SitePage, SiteSection, SOURCE_URL, SUPPORT_EMAIL } from "@/components/allora-site/site-page";
+import { SitePage, SiteSection, SUPPORT_EMAIL } from "@/components/allora-site/site-page";
 
 export const Route = createFileRoute("/terms")({
   head: () => pageHead("Terms of Use", "Terms for using the ALLORA AI agent app and the allora.2bd.net website.", "/terms/"),
@@ -14,8 +14,7 @@ function Terms() {
         <p>
           ALLORA is a free, open-source personal AI agent app, built on the open-source Rakazo project and released
           under the <a href="https://www.apache.org/licenses/LICENSE-2.0" target="_blank" rel="noreferrer">Apache License 2.0</a>.
-          The source code is at <a href={SOURCE_URL} target="_blank" rel="noreferrer">GitHub</a>. Your use of the
-          code is governed by that license.
+          Your use of the code is governed by that license.
         </p>
       </SiteSection>
       <SiteSection title="2. Your server, your accounts">

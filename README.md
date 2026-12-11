@@ -4,7 +4,6 @@ Source for **[allora.2bd.net](https://allora.2bd.net)**, the website of ALLORA, 
 
 - Live site: https://allora.2bd.net
 - Android app: https://allora.2bd.net/try
-- Agent source code: https://github.com/surendrarongal74-jpg/allora-agent
 
 Build the static site (published to the `gh-pages` branch):
 

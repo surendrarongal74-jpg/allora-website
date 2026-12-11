@@ -1,10 +1,10 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { pageHead } from "@/lib/seo";
 import { ArrowDownToLine, ArrowUpRight } from "lucide-react";
-import { APK_URL, APK_UPDATED, SitePage, SiteSection, SOURCE_URL } from "@/components/allora-site/site-page";
+import { APK_URL, APK_UPDATED, SitePage, SiteSection } from "@/components/allora-site/site-page";
 
 export const Route = createFileRoute("/download")({
-  head: () => pageHead("Download", "Download the free ALLORA AI agent app. Get the Android APK, or build the desktop and iOS apps from the open-source code.", "/download/"),
+  head: () => pageHead("Download", "Download the free ALLORA AI agent app for Android.", "/download/"),
   component: Download,
 });
 
@@ -24,8 +24,7 @@ function Download() {
       <SiteSection title="iPhone, Mac, Windows and Linux">
         <p>
           There are no published ALLORA builds for these platforms yet. The web app works in any browser once you
-          run a server, and the desktop and iOS apps can be built from the{" "}
-          <a href={SOURCE_URL} target="_blank" rel="noreferrer">source code</a>.
+          run a server.
         </p>
       </SiteSection>
       <SiteSection title="Need a server?">

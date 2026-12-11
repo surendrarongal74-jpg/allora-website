@@ -44,7 +44,7 @@ stop links you sent but nobody has used, choose **⋯** next to **Invite**, then
 
 Someone outside your organization sees what sharing means and chooses **Join**. They join that
 space only: it shows up in their space list next to their own spaces, and your other spaces stay
-private. They don't join your organization or take a seat. Its [audit log](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/self-host-audit-log.md) records what
+private. They don't join your organization or take a seat. Its audit log records what
 they do in the space, but never names their own vault items.
 
 Sharing is per space, not per bot: you can't share one bot and keep the others private. To give

@@ -42,7 +42,7 @@ the current run.
   while keeping it visible in chat.
 - Hold the microphone to talk instead of typing. See [Voice and calls](https://allora.2bd.net/docs/voice-and-calls.md).
 
-Bots reply with formatted text, tables, charts, files and [pages](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/pages.md). Files they send open
+Bots reply with formatted text, tables, charts, files and pages. Files they send open
 in a preview and can be downloaded. Every file a bot has sent is also listed under **Artifacts** in
 the account menu. Bots can find files you sent them long ago, so "the lease I sent you" works
 without sending it again.

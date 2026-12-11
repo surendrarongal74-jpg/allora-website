@@ -5,8 +5,7 @@ everything on your own computer.
 
 ## Install
 
-See [https://allora.2bd.net/download/](https://allora.2bd.net/download/) for current builds. Desktop builds can also be produced from source
-in [https://github.com/surendrarongal74-jpg/allora-agent](https://github.com/surendrarongal74-jpg/allora-agent) (`apps/desktop`).
+See [https://allora.2bd.net/download/](https://allora.2bd.net/download/) for current builds.
 
 ## Choose a server
 
@@ -19,7 +18,7 @@ The first time it opens, the app asks which server to use:
   only this desktop app can create accounts on it, and only this computer can reach it by default.
   To connect a phone on an always-on host, turn on **Phone access** in **Settings → Computers**
   and scan the pairing QR code from the mobile app
-  ([details](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/self-host-clients.md#desktop-this-computer-servers)).
+  (details).
 - **Existing instance**: connect to a ALLORA server you or your team already run. Enter its
   **Server address** and choose **Check connection**.
 

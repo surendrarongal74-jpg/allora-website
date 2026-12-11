@@ -67,7 +67,7 @@ redirected mail keeps its original sender and recipients, so it never names the 
 email domain. Mail from anyone else, and mail sent BCC, starts nothing, but the bot keeps every
 email in its inbox either way. If mail from your own address can't be verified, the chat says so;
 your email provider then needs DKIM signing turned on for your domain. Appears only when your
-server [receives email](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/self-host-inbound-email.md).
+server receives email.
 
 ### Slack message
 

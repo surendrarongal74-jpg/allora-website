@@ -3,7 +3,6 @@ export const SITE_URL = "https://allora.2bd.net";
 export const SITE_NAME = "ALLORA";
 export const OG_IMAGE = `${SITE_URL}/assets/world/allora-desktop-poster.png`;
 export const LOGO_URL = `${SITE_URL}/assets/brand/allora-mascot.png`;
-export const GITHUB_URL = "https://github.com/surendrarongal74-jpg/allora-agent";
 export const PRODUCT_HUNT_URL = "https://www.producthunt.com/products/allora-3";
 export const SUPPORT_EMAIL = "allorasupport@gmail.com";
 
@@ -48,8 +47,8 @@ export const HOME_FAQ: { q: string; a: string }[] = [
     a: "Yes. ALLORA is a free AI agent. You can try it in your browser, install the Android app at no cost, or run your own server with the self-hosting guide.",
   },
   {
-    q: "Is ALLORA open source?",
-    a: "Yes. ALLORA is an open-source AI agent and its full source code is public on GitHub, so you can read it, build it and self-host it.",
+    q: "Can I self-host ALLORA?",
+    a: "Yes. You can run ALLORA on your own server; see the self-hosting guide on this site.",
   },
   {
     q: "What can the ALLORA agent do?",
@@ -74,7 +73,7 @@ export function homeJsonLd() {
       url: `${SITE_URL}/`,
       logo: LOGO_URL,
       email: SUPPORT_EMAIL,
-      sameAs: [GITHUB_URL, PRODUCT_HUNT_URL],
+      sameAs: [PRODUCT_HUNT_URL],
     },
     {
       "@context": "https://schema.org",
@@ -89,7 +88,6 @@ export function homeJsonLd() {
       downloadUrl: `${SITE_URL}/try`,
       image: OG_IMAGE,
       isAccessibleForFree: true,
-      license: GITHUB_URL,
       offers: [
         { "@type": "Offer", price: "0", priceCurrency: "INR" },
         { "@type": "Offer", price: "0", priceCurrency: "USD" },

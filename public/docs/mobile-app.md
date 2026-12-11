@@ -13,18 +13,18 @@ You can also choose **Get the mobile app** from the account menu in the web or d
 
 Sign in to your ALLORA server. To use a different server, tap **Use a custom server** on
 the sign-in screen and enter its address. For a server on your local network, follow
-[Connecting a phone on the same network](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/self-host-clients.md#connecting-a-phone-on-the-same-network);
-over Tailscale, follow [Connecting a phone over Tailscale](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/self-host-clients.md#connecting-a-phone-over-tailscale).
+Connecting a phone on the same network;
+over Tailscale, follow Connecting a phone over Tailscale.
 To connect to the desktop app's **This computer** server, turn on **Phone access** in desktop
 **Settings → Computers** and scan the QR code or paste the pairing link under
 **Use a custom server → Pair with computer**; see
-[Desktop "This computer" servers](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/self-host-clients.md#desktop-this-computer-servers).
+Desktop "This computer" servers.
 
 Custom servers you switch to or away from are listed on that screen (the five most recent are kept,
 counting the one in use; press and hold one to remove it). Mobile keeps each server's sign-in on
 the device, and you can stay signed in to multiple accounts and switch between accounts and saved
 servers from the inbox title menu or Settings. See
-[Apps and clients](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/self-host-clients.md#connect-mobile-clients).
+Apps and clients.
 
 ## What you can do
 
@@ -58,7 +58,7 @@ Bots notify you when they finish or need input, controlled per bot with
 
 On iOS, Live Activities show bots at work on the Lock Screen and in the Dynamic Island.
 They are unavailable with the App Store build connected to a self-hosted server; see
-[the APNs requirements](https://github.com/surendrarongal74-jpg/allora-agent/blob/main/docs/self-host-clients.md#mobile-incoming-calls).
+the APNs requirements.
 
 On Android, **Notifications** in Settings also lets you choose which kinds you get, including a live
 working status while a bot runs.

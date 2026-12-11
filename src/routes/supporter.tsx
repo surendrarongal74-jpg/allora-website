@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { pageHead } from "@/lib/seo";
 import { Mail } from "lucide-react";
-import { SitePage, SiteSection, SOURCE_URL, SUPPORT_EMAIL } from "@/components/allora-site/site-page";
+import { SitePage, SiteSection, SUPPORT_EMAIL } from "@/components/allora-site/site-page";
 
 export const Route = createFileRoute("/supporter")({
   head: () => pageHead("Support ALLORA", "Ways to support ALLORA, a free and open-source personal AI agent, and help keep it free for everyone.", "/supporter/"),
@@ -27,9 +27,8 @@ function Supporter() {
       <SiteSection title="Other ways to help">
         <ul className="site-list">
           <li>
-            Star and share the project on <a href={SOURCE_URL} target="_blank" rel="noreferrer">GitHub</a>.
+            Report bugs and suggest features by email at <a href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL}</a>.
           </li>
-          <li>Report bugs and suggest features by email or GitHub issues.</li>
           <li>
             Build and <a href="/plugins/submit/">submit a plugin</a>.
           </li>

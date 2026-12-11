@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { pageHead } from "@/lib/seo";
-import { SitePage, SiteSection, SOURCE_URL, SUPPORT_EMAIL } from "@/components/allora-site/site-page";
+import { SitePage, SiteSection, SUPPORT_EMAIL } from "@/components/allora-site/site-page";
 
 export const Route = createFileRoute("/docs/troubleshooting")({
   head: () => pageHead("Troubleshooting", "Causes and fixes for errors you may see in the ALLORA AI agent app, plus a ready-made prompt to troubleshoot with your agent.", "/docs/troubleshooting/"),
@@ -32,8 +32,7 @@ function Troubleshooting() {
         <pre className="site-code">{prompt}</pre>
         <p>
           Review proposed commands before running them. If this guide doesn't solve it, email{" "}
-          <a href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL}</a> or open an issue on{" "}
-          <a href={`${SOURCE_URL}/issues`} target="_blank" rel="noreferrer">GitHub</a> with the error code, version,
+          <a href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL}</a> with the error code, version,
           installation method and steps to reproduce. Remove secrets and personal information first.
         </p>
       </SiteSection>
