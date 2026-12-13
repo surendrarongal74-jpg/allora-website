@@ -2,7 +2,7 @@
 export const SITE_URL = "https://allora.2bd.net";
 export const SITE_NAME = "ALLORA";
 export const OG_IMAGE = `${SITE_URL}/assets/world/allora-desktop-poster.png`;
-export const LOGO_URL = `${SITE_URL}/assets/brand/allora-mascot.png`;
+export const LOGO_URL = `${SITE_URL}/assets/brand/allora-logo.png`;
 export const PRODUCT_HUNT_URL = "https://www.producthunt.com/products/allora-3";
 export const SUPPORT_EMAIL = "allorasupport@gmail.com";
 export const LINKEDIN_URL = "https://www.linkedin.com/in/allora-agent-5710a3442/";
