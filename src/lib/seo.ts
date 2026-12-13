@@ -7,7 +7,9 @@ export const PRODUCT_HUNT_URL = "https://www.producthunt.com/products/allora-3";
 export const SUPPORT_EMAIL = "allorasupport@gmail.com";
 export const LINKEDIN_URL = "https://www.linkedin.com/in/allora-agent-5710a3442/";
 export const INSTAGRAM_URL = "https://www.instagram.com/allora_agent?lqvp=Zml4Y2dlMTd1djQz";
-export const SAME_AS = [PRODUCT_HUNT_URL, LINKEDIN_URL, INSTAGRAM_URL];
+export const GITHUB_URL = "https://github.com/surendrarongal74-jpg/allora-agent";
+export const CRUNCHBASE_URL = "https://www.crunchbase.com/organization/allora-c65e";
+export const SAME_AS = [PRODUCT_HUNT_URL, GITHUB_URL, CRUNCHBASE_URL, LINKEDIN_URL, INSTAGRAM_URL];
 
 export const HOME_TITLE = "ALLORA – Free-to-Use AI Agent With Its Own Computer";
 export const HOME_DESCRIPTION =
