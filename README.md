@@ -1,9 +1,9 @@
 # ALLORA website
 
-Source for **[allora.2bd.net](https://allora.2bd.net)**, the website of ALLORA, a free-to-use personal AI agent with its own computer. It researches, codes, browses, manages files and automates your work, with integrations, routines, skills, memory, a web app and an Android app.
+Source for **[alloraagent.in](https://alloraagent.in)**, the website of ALLORA, a free-to-use personal AI agent with its own computer. It researches, codes, browses, manages files and automates your work, with integrations, routines, skills, memory, a web app and an Android app.
 
-- Live site: https://allora.2bd.net
-- Android app: https://allora.2bd.net/try
+- Live site: https://alloraagent.in
+- Android app: https://alloraagent.in/try
 
 Build the static site (published to the `gh-pages` branch):
 

@@ -5,7 +5,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 const outDir = path.resolve(process.argv[2] || "dist/static");
-const ORIGIN = "https://allora.2bd.net";
+const ORIGIN = "https://alloraagent.in";
 const routes = [
   "/", "/try", "/more/", "/plugins/submit/", "/integrations/", "/terms/", "/privacy/",
   "/supporter/", "/priority-support/", "/docs/self-host/", "/docs/troubleshooting/", "/download/",

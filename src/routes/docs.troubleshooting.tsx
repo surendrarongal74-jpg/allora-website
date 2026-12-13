@@ -8,7 +8,7 @@ export const Route = createFileRoute("/docs/troubleshooting")({
 });
 
 const prompt = `Help me troubleshoot ALLORA using this guide:
-https://allora.2bd.net/docs/troubleshooting/
+https://alloraagent.in/docs/troubleshooting/
 
 Error code: <code from the relevant section>
 App version: <version>

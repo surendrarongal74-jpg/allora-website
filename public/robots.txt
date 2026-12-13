@@ -31,4 +31,4 @@ Allow: /
 User-agent: Googlebot
 Allow: /
 
-Sitemap: https://allora.2bd.net/sitemap.xml
+Sitemap: https://alloraagent.in/sitemap.xml

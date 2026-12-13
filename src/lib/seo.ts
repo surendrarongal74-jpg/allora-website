@@ -1,5 +1,5 @@
 // Shared SEO helpers: canonical URLs, social tags and structured data.
-export const SITE_URL = "https://allora.2bd.net";
+export const SITE_URL = "https://alloraagent.in";
 export const SITE_NAME = "ALLORA";
 export const OG_IMAGE = `${SITE_URL}/assets/world/allora-desktop-poster.png`;
 export const LOGO_URL = `${SITE_URL}/assets/brand/allora-logo.png`;
@@ -102,7 +102,7 @@ export const HOME_FAQ: { q: string; a: string }[] = [
   },
   {
     q: "How do I get the ALLORA Android app?",
-    a: "Open the download page at allora.2bd.net/try and tap Download ALLORA APK, then open the file on your Android device and follow the install prompts.",
+    a: "Open the download page at alloraagent.in/try and tap Download ALLORA APK, then open the file on your Android device and follow the install prompts.",
   },
 ];
 
@@ -112,7 +112,7 @@ export function homeJsonLd() {
       "@context": "https://schema.org",
       "@type": "WebSite",
       name: SITE_NAME,
-      alternateName: ["ALLORA AI", "ALLORA AI Agent", "ALLORA Agent", "allora.2bd.net"],
+      alternateName: ["ALLORA AI", "ALLORA AI Agent", "ALLORA Agent", "alloraagent.in"],
       url: `${SITE_URL}/`,
       description: HOME_DESCRIPTION,
       inLanguage: "en",

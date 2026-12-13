@@ -15,11 +15,11 @@ const FAQ: Faq = [
   },
   {
     q: "Is there a free AI agent app for my phone?",
-    a: "Yes. ALLORA has a free Android app you can download from allora.2bd.net/try, and a web app you can use in a browser.",
+    a: "Yes. ALLORA has a free Android app you can download from alloraagent.in/try, and a web app you can use in a browser.",
   },
   {
     q: "Can I run the free AI agent on my own server?",
-    a: "Yes. ALLORA can be self-hosted on a server you control. The self-hosting guide on allora.2bd.net explains the setup with Docker.",
+    a: "Yes. ALLORA can be self-hosted on a server you control. The self-hosting guide on alloraagent.in explains the setup with Docker.",
   },
 ];
 

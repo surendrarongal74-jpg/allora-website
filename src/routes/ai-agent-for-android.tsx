@@ -7,11 +7,11 @@ const PATH = "/ai-agent-for-android/";
 const FAQ: Faq = [
   {
     q: "Is there an AI agent app for Android?",
-    a: "Yes. ALLORA is an AI agent app for Android. You can download the APK from allora.2bd.net/try and install it on your phone or tablet. It is free to use.",
+    a: "Yes. ALLORA is an AI agent app for Android. You can download the APK from alloraagent.in/try and install it on your phone or tablet. It is free to use.",
   },
   {
     q: "Is ALLORA on the Google Play Store?",
-    a: "The ALLORA Android app is currently distributed as an APK file from the official download page at allora.2bd.net/try. Android may ask you to allow installing an app from the web.",
+    a: "The ALLORA Android app is currently distributed as an APK file from the official download page at alloraagent.in/try. Android may ask you to allow installing an app from the web.",
   },
   {
     q: "Does the AI agent run on my phone's battery and storage?",
@@ -92,7 +92,7 @@ function AiAgentForAndroid() {
       </SiteSection>
       <SiteSection title="Install the AI agent app on Android">
         <ol className="site-list">
-          <li>Open allora.2bd.net/try on your Android phone and tap Download ALLORA APK.</li>
+          <li>Open alloraagent.in/try on your Android phone and tap Download ALLORA APK.</li>
           <li>Open the downloaded file and allow the installation if Android asks.</li>
           <li>Launch ALLORA, sign in and give your agent its first task.</li>
         </ol>

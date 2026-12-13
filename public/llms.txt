@@ -1,6 +1,6 @@
 # ALLORA
 
-> ALLORA is a free-to-use personal AI agent with its own computer. Each agent has a browser, a terminal and files, so it can research the web, write and run code, browse websites, manage files and automate work. It is available as an Android app and a web app, and can also be self-hosted. Website: https://allora.2bd.net/
+> ALLORA is a free-to-use personal AI agent with its own computer. Each agent has a browser, a terminal and files, so it can research the web, write and run code, browse websites, manage files and automate work. It is available as an Android app and a web app, and can also be self-hosted. Website: https://alloraagent.in/
 
 ALLORA is not related to the Allora Network blockchain project. It is an independent personal AI agent app.
 
@@ -21,23 +21,23 @@ ALLORA is free to use. There are no paid plans, subscriptions or credits. You co
 
 ## Main pages
 
-- [Home](https://allora.2bd.net/): overview of the ALLORA AI agent and FAQ
-- [Download / try ALLORA](https://allora.2bd.net/try): get the Android app (APK)
-- [Free AI agent](https://allora.2bd.net/free-ai-agent/): what a free AI agent app can do and how ALLORA stays free to use
-- [AI agent for Android](https://allora.2bd.net/ai-agent-for-android/): the ALLORA AI agent app for Android
-- [Manus alternative](https://allora.2bd.net/manus-alternative/): a fair comparison of ALLORA and Manus
-- [AI website builder](https://allora.2bd.net/ai-website-builder/): ALLORA designs, codes and checks real websites from a description
-- [AI app builder](https://allora.2bd.net/ai-app-builder/): ALLORA writes, runs and fixes apps, including Android apps
-- [Free UPI payment gateway](https://allora.2bd.net/free-upi-payment-gateway/): ALLORA Pay, UPI payments with 0% commission
-- [Integrations](https://allora.2bd.net/integrations/): connecting apps and MCP servers
-- [Self-hosting guide](https://allora.2bd.net/docs/self-host/): run ALLORA on your own server
-- [Troubleshooting](https://allora.2bd.net/docs/troubleshooting/)
-- [Resources](https://allora.2bd.net/more/)
+- [Home](https://alloraagent.in/): overview of the ALLORA AI agent and FAQ
+- [Download / try ALLORA](https://alloraagent.in/try): get the Android app (APK)
+- [Free AI agent](https://alloraagent.in/free-ai-agent/): what a free AI agent app can do and how ALLORA stays free to use
+- [AI agent for Android](https://alloraagent.in/ai-agent-for-android/): the ALLORA AI agent app for Android
+- [Manus alternative](https://alloraagent.in/manus-alternative/): a fair comparison of ALLORA and Manus
+- [AI website builder](https://alloraagent.in/ai-website-builder/): ALLORA designs, codes and checks real websites from a description
+- [AI app builder](https://alloraagent.in/ai-app-builder/): ALLORA writes, runs and fixes apps, including Android apps
+- [Free UPI payment gateway](https://alloraagent.in/free-upi-payment-gateway/): ALLORA Pay, UPI payments with 0% commission
+- [Integrations](https://alloraagent.in/integrations/): connecting apps and MCP servers
+- [Self-hosting guide](https://alloraagent.in/docs/self-host/): run ALLORA on your own server
+- [Troubleshooting](https://alloraagent.in/docs/troubleshooting/)
+- [Resources](https://alloraagent.in/more/)
 
 ## Docs
 
-- [Getting started (Markdown)](https://allora.2bd.net/docs.md)
-- [Full overview for AI assistants](https://allora.2bd.net/llms-full.txt)
+- [Getting started (Markdown)](https://alloraagent.in/docs.md)
+- [Full overview for AI assistants](https://alloraagent.in/llms-full.txt)
 
 ## Contact
 

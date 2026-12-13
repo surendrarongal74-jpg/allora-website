@@ -3,7 +3,7 @@ import { pageHead } from "@/lib/seo";
 import { SitePage, SiteSection, SUPPORT_EMAIL } from "@/components/allora-site/site-page";
 
 export const Route = createFileRoute("/terms")({
-  head: () => pageHead("Terms of Use", "Terms for using the ALLORA AI agent app and the allora.2bd.net website.", "/terms/"),
+  head: () => pageHead("Terms of Use", "Terms for using the ALLORA AI agent app and the alloraagent.in website.", "/terms/"),
   component: Terms,
 });
 

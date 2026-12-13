@@ -71,7 +71,7 @@ server receives email.
 
 ### Slack message
 
-Runs when the bot receives a message in Slack. Needs [Slack connected](https://allora.2bd.net/docs/messaging-apps.md).
+Runs when the bot receives a message in Slack. Needs [Slack connected](https://alloraagent.in/docs/messaging-apps.md).
 
 ### Only some events
 
@@ -110,7 +110,7 @@ runs only on items or events it can confirm match.
 
 > [!NOTE]
 > A routine run started by a webhook, an email or a Slack message follows your
-> [approval](https://allora.2bd.net/docs/approvals.md) mode and Always allow list. Since outside text could steer it, tools
+> [approval](https://alloraagent.in/docs/approvals.md) mode and Always allow list. Since outside text could steer it, tools
 > that change something are checked even if they never ask in your own chats. Nobody may be
 > watching, so an approval card it posts expires after 30 minutes by default and the action isn't done.
 > `UNATTENDED_APPROVAL_EXPIRE_AFTER_MS` changes that window. Always allow on a
