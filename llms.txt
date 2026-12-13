@@ -26,6 +26,9 @@ ALLORA is free to use. There are no paid plans, subscriptions or credits. You co
 - [Free AI agent](https://allora.2bd.net/free-ai-agent/): what a free AI agent app can do and how ALLORA stays free to use
 - [AI agent for Android](https://allora.2bd.net/ai-agent-for-android/): the ALLORA AI agent app for Android
 - [Manus alternative](https://allora.2bd.net/manus-alternative/): a fair comparison of ALLORA and Manus
+- [AI website builder](https://allora.2bd.net/ai-website-builder/): ALLORA designs, codes and checks real websites from a description
+- [AI app builder](https://allora.2bd.net/ai-app-builder/): ALLORA writes, runs and fixes apps, including Android apps
+- [Free UPI payment gateway](https://allora.2bd.net/free-upi-payment-gateway/): ALLORA Pay, UPI payments with 0% commission
 - [Integrations](https://allora.2bd.net/integrations/): connecting apps and MCP servers
 - [Self-hosting guide](https://allora.2bd.net/docs/self-host/): run ALLORA on your own server
 - [Troubleshooting](https://allora.2bd.net/docs/troubleshooting/)
