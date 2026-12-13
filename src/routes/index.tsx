@@ -12,7 +12,7 @@ export const Route = createFileRoute("/")({
 const APK = "https://github.com/surendrarongal74-jpg/allora-agent/releases/download/android/allora.apk";
 const AGENT = "https://5173-agrenfs23dnn3ep3o7n2dl55lm.instabox.tech";
 const PAY = "https://4100-agrfw7v2nuv36okozva35rzgwm.instabox.tech";
-const mascot = "/assets/brand/allora-mascot.png";
+const mascot = "/assets/brand/allora-logo-256.png";
 const fullMascot = "/assets/brand/allora-mascot-cutout.webp";
 const instagramUrl = "https://www.instagram.com/allora_agent?lqvp=Zml4Y2dlMTd1djQz";
 

@@ -11,7 +11,7 @@ export const Route = createFileRoute("/try")({
   component: TryApp,
 });
 const APK = APK_URL;
-const mascot = "/assets/brand/allora-mascot.png";
+const mascot = "/assets/brand/allora-logo-256.png";
 const instagramUrl = "https://www.instagram.com/allora_agent?lqvp=Zml4Y2dlMTd1djQz";
 
 function TryApp() {

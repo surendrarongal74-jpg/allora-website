@@ -1,7 +1,8 @@
 // Shared SEO helpers: canonical URLs, social tags and structured data.
 export const SITE_URL = "https://alloraagent.in";
 export const SITE_NAME = "ALLORA";
-export const OG_IMAGE = `${SITE_URL}/assets/world/allora-desktop-poster.png`;
+export const OG_IMAGE = `${SITE_URL}/assets/social/allora-og.jpg`;
+export const OG_IMAGE_ALT = "ALLORA – Your personal AI agent. A smarter tomorrow.";
 export const LOGO_URL = `${SITE_URL}/assets/brand/allora-logo.png`;
 export const PRODUCT_HUNT_URL = "https://www.producthunt.com/products/allora-3";
 export const SUPPORT_EMAIL = "allorasupport@gmail.com";
@@ -32,9 +33,14 @@ export function seoHead(title: string, description: string, path: string, extraM
       { property: "og:description", content: description },
       { property: "og:url", content: url },
       { property: "og:image", content: OG_IMAGE },
+      { property: "og:image:type", content: "image/jpeg" },
+      { property: "og:image:width", content: "1200" },
+      { property: "og:image:height", content: "630" },
+      { property: "og:image:alt", content: OG_IMAGE_ALT },
       { name: "twitter:title", content: title },
       { name: "twitter:description", content: description },
       { name: "twitter:image", content: OG_IMAGE },
+      { name: "twitter:image:alt", content: OG_IMAGE_ALT },
       ...extraMeta,
     ],
     links: [{ rel: "canonical", href: url }],
