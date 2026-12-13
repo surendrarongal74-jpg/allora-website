@@ -9,7 +9,7 @@ const ORIGIN = "https://allora.2bd.net";
 const routes = [
   "/", "/try", "/more/", "/plugins/submit/", "/integrations/", "/terms/", "/privacy/",
   "/supporter/", "/priority-support/", "/docs/self-host/", "/docs/troubleshooting/", "/download/",
-  "/free-ai-agent/", "/ai-agent-for-android/", "/manus-alternative/",
+  "/free-ai-agent/", "/ai-agent-for-android/", "/manus-alternative/", "/ai-website-builder/", "/ai-app-builder/", "/free-upi-payment-gateway/",
 ];
 
 const server = (await import(pathToFileURL(path.resolve("dist/server/server.js")).href)).default;
@@ -33,7 +33,15 @@ for (const r of routes) {
   console.log("rendered", r, status, html.length);
 }
 // Existing deploys serve the home page as 404.html; keep that behaviour.
-fs.copyFileSync(path.join(outDir, "index.html"), path.join(outDir, "404.html"));
+// Mark it noindex and drop the canonical so missing URLs never count as copies of the home page.
+{
+  const home = fs.readFileSync(path.join(outDir, "index.html"), "utf8");
+  const notFound = home
+    .replace(/<link rel="canonical"[^>]*>/g, "")
+    .replace(/<meta name="robots" content="[^"]*"\/?>/g, "")
+    .replace("<head>", '<head><meta name="robots" content="noindex, follow"/>');
+  fs.writeFileSync(path.join(outDir, "404.html"), notFound);
+}
 // GitHub Pages: custom domain + serve files as-is (robots.txt, sitemap.xml and the Search
 // Console verification file come from public/).
 fs.writeFileSync(path.join(outDir, "CNAME"), new URL(ORIGIN).hostname);

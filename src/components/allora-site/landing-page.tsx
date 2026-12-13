@@ -7,6 +7,9 @@ export const LANDING_LINKS = [
   { href: "/free-ai-agent/", title: "Free AI agent", text: "What a free AI agent app can do, and how ALLORA keeps it free to use." },
   { href: "/ai-agent-for-android/", title: "AI agent for Android", text: "A personal AI agent app for your Android phone." },
   { href: "/manus-alternative/", title: "Manus alternative", text: "A fair look at ALLORA as a free alternative to Manus." },
+  { href: "/ai-website-builder/", title: "AI website builder", text: "An AI agent that builds and publishes real websites from a description." },
+  { href: "/ai-app-builder/", title: "AI app builder", text: "Describe an app and let the ALLORA agent build it, including Android apps." },
+  { href: "/free-upi-payment-gateway/", title: "Free UPI payment gateway", text: "ALLORA Pay: UPI payments with 0% commission, straight to your own UPI ID." },
 ];
 
 export function LandingPage({

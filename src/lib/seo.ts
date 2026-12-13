@@ -39,9 +39,48 @@ export function seoHead(title: string, description: string, path: string, extraM
   };
 }
 
+/** BreadcrumbList JSON-LD: Home > page. */
+export function breadcrumbJsonLd(name: string, path: string) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "ALLORA", item: `${SITE_URL}/` },
+      { "@type": "ListItem", position: 2, name, item: canonicalUrl(path) },
+    ],
+  };
+}
+
 /** Title for a secondary page: "<Page> – ALLORA AI Agent". */
-export function pageHead(page: string, description: string, path: string) {
-  return seoHead(`${page} – ALLORA AI Agent`, description, path);
+export function pageHead(page: string, description: string, path: string, extra: Record<string, unknown>[] = []) {
+  return seoHead(`${page} – ALLORA AI Agent`, description, path, [
+    { property: "og:type", content: "website" },
+    { "script:ld+json": breadcrumbJsonLd(page, path) },
+    ...extra,
+  ]);
+}
+
+export const APK_DOWNLOAD_URL =
+  "https://github.com/surendrarongal74-jpg/allora-agent/releases/download/android/allora.apk";
+
+/** MobileApplication JSON-LD for the Android download pages. */
+export function androidAppJsonLd() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    name: "ALLORA AI Agent",
+    alternateName: ["ALLORA", "ALLORA AI", "ALLORA Agent"],
+    description: HOME_DESCRIPTION,
+    operatingSystem: "Android",
+    applicationCategory: "ProductivityApplication",
+    url: `${SITE_URL}/try`,
+    downloadUrl: APK_DOWNLOAD_URL,
+    installUrl: `${SITE_URL}/try`,
+    image: OG_IMAGE,
+    isAccessibleForFree: true,
+    offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+    publisher: { "@type": "Organization", name: SITE_NAME, url: `${SITE_URL}/` },
+  };
 }
 
 export const HOME_FAQ: { q: string; a: string }[] = [
@@ -71,8 +110,19 @@ export function homeJsonLd() {
   return [
     {
       "@context": "https://schema.org",
+      "@type": "WebSite",
+      name: SITE_NAME,
+      alternateName: ["ALLORA AI", "ALLORA AI Agent", "ALLORA Agent", "allora.2bd.net"],
+      url: `${SITE_URL}/`,
+      description: HOME_DESCRIPTION,
+      inLanguage: "en",
+      publisher: { "@type": "Organization", name: SITE_NAME, url: `${SITE_URL}/` },
+    },
+    {
+      "@context": "https://schema.org",
       "@type": "Organization",
       name: SITE_NAME,
+      alternateName: ["ALLORA AI", "ALLORA AI Agent"],
       description: HOME_DESCRIPTION,
       url: `${SITE_URL}/`,
       logo: LOGO_URL,
@@ -126,9 +176,10 @@ export function faqJsonLd(faq: Faq) {
 }
 
 /** Head for a landing page: full custom title, description, canonical, og/twitter tags and FAQ JSON-LD. */
-export function landingHead(title: string, description: string, path: string, faq: Faq) {
+export function landingHead(title: string, description: string, path: string, faq: Faq, crumb?: string) {
   return seoHead(title, description, path, [
     { property: "og:type", content: "website" },
+    { "script:ld+json": breadcrumbJsonLd(crumb ?? title.split(" – ")[0], path) },
     { "script:ld+json": faqJsonLd(faq) },
     {
       "script:ld+json": {

@@ -4,10 +4,10 @@ import { useEffect } from "react";
 import { APK_URL, APK_UPDATED } from "@/components/allora-site/site-page";
 import { ArrowLeft, ArrowDownToLine, Smartphone, ShieldCheck, Check, ArrowUpRight, Mail } from "lucide-react";
 
-import { pageHead } from "@/lib/seo";
+import { pageHead, androidAppJsonLd } from "@/lib/seo";
 
 export const Route = createFileRoute("/try")({
-  head: () => pageHead("Download the Android App", "Download the free ALLORA AI agent app for Android. Get the APK, install it in three steps and start working with your personal AI agent.", "/try"),
+  head: () => pageHead("Download the Android App", "Download the free ALLORA AI agent app for Android. Get the APK, install it in three steps and start working with your personal AI agent.", "/try", [{ "script:ld+json": androidAppJsonLd() }]),
   component: TryApp,
 });
 const APK = APK_URL;
