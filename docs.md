@@ -5,33 +5,33 @@ routines, and computer, and you can reach it from the web, desktop, and mobile a
 
 ## Start with your first bot
 
-1. Install the ALLORA app ([download](https://allora.2bd.net/download/)) and sign in to your ALLORA server, or run your own
-   instance with the [self-hosting guide](https://allora.2bd.net/docs/self-host.md).
+1. Install the ALLORA app ([download](https://alloraagent.in/download/)) and sign in to your ALLORA server, or run your own
+   instance with the [self-hosting guide](https://alloraagent.in/docs/self-host.md).
 2. When you set up a new account, ALLORA creates your first bot, **Chief**. On the web and
    desktop, Chief's chat opens automatically. On mobile, tap **Chief** in the bot list. If
    there isn't a bot in your current space, choose **New bot**.
 3. Tell the bot its job in plain words. It asks for anything else it needs.
 
-More in [Bots and chats](https://allora.2bd.net/docs/bots-and-chats.md).
+More in [Bots and chats](https://alloraagent.in/docs/bots-and-chats.md).
 
 ## Connect your apps
 
 Bots work in the apps you already use: Gmail, Slack, Notion, GitHub, and
-[1,400+ more](https://allora.2bd.net/integrations/). Ask a bot to connect one and approve the sign-in it sends you. See
-[Connect apps](https://allora.2bd.net/docs/integrations.md).
+[1,400+ more](https://alloraagent.in/integrations/). Ask a bot to connect one and approve the sign-in it sends you. See
+[Connect apps](https://alloraagent.in/docs/integrations.md).
 
 ## Give it a schedule
 
 Ask for a routine, such as "every weekday at 8am, summarize my inbox". The bot runs it on its own
-computer and reports back in the same chat. See [Routines](https://allora.2bd.net/docs/routines.md).
+computer and reports back in the same chat. See [Routines](https://alloraagent.in/docs/routines.md).
 
 ## Decide what it can do alone
 
-Choose whether bots ask before acting in [Approvals](https://allora.2bd.net/docs/approvals.md).
+Choose whether bots ask before acting in [Approvals](https://alloraagent.in/docs/approvals.md).
 
 ## Bring an agent you already have
 
-Coming from OpenClaw, Hermes or another assistant? [Import it](https://allora.2bd.net/docs/import-an-agent.md) as a new bot.
+Coming from OpenClaw, Hermes or another assistant? [Import it](https://alloraagent.in/docs/import-an-agent.md) as a new bot.
 
 ## About ALLORA
 

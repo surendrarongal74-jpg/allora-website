@@ -191,7 +191,7 @@ Compose bot homes mount only their own subdirectory of the application volume us
 
 ## Configure and operate
 
-- [Configuration](https://allora.2bd.net/docs/self-host-configuration.md): how settings reach each service, run limits, the
+- [Configuration](https://alloraagent.in/docs/self-host-configuration.md): how settings reach each service, run limits, the
   database and outbound proxies.
 - Secrets: the required keys and how to keep them.
 - Sign-in and accounts: who can sign up, setting up a team,

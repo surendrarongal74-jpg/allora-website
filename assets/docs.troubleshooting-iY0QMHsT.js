@@ -1,5 +1,5 @@
-import{N as e}from"./index-BhWqE_ep.js";import{a as t,i as n,r}from"./site-page-CojCLQJi.js";var i=e(),a=`Help me troubleshoot ALLORA using this guide:
-https://allora.2bd.net/docs/troubleshooting/
+import{N as e}from"./index-C3zH_xb6.js";import{a as t,i as n,r}from"./site-page-IDQ5gtUK.js";var i=e(),a=`Help me troubleshoot ALLORA using this guide:
+https://alloraagent.in/docs/troubleshooting/
 
 Error code: <code from the relevant section>
 App version: <version>
