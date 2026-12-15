@@ -1,0 +1,47 @@
+# ALLORA
+
+> ALLORA is a free-to-use personal AI agent with its own computer. Each agent has a browser, a terminal and files, so it can research the web, write and run code, browse websites, manage files and automate work. It is available as an Android app and a web app, and can also be self-hosted. Website: https://alloraagent.in/
+
+ALLORA is not related to the Allora Network blockchain project. It is an independent personal AI agent app.
+
+## Key features
+
+- Its own computer: browser, terminal and file system for every agent
+- Research, writing, coding and building small sites and tools
+- Works in Telegram, Slack, WhatsApp, GitHub, Gmail and 1,400+ other apps
+- Routines: tasks that run on a schedule
+- Memory, skills, plugins and MCP servers
+- Approvals: choose what the agent may do alone and what it must ask about first
+- Android app and web app; self-hosting with Docker
+- ALLORA Pay: a free-to-use UPI payment gateway with 0% commission
+
+## Pricing
+
+ALLORA is free to use. There are no paid plans, subscriptions or credits. You connect your own AI model provider key (for example OpenRouter) or a model subscription, and that provider's own billing applies.
+
+## Main pages
+
+- [Home](https://alloraagent.in/): overview of the ALLORA AI agent and FAQ
+- [Download / try ALLORA](https://alloraagent.in/try): get the Android app (APK)
+- [Free AI agent](https://alloraagent.in/free-ai-agent/): what a free AI agent app can do and how ALLORA stays free to use
+- [AI agent for Android](https://alloraagent.in/ai-agent-for-android/): the ALLORA AI agent app for Android
+- [Manus alternative](https://alloraagent.in/manus-alternative/): a fair comparison of ALLORA and Manus
+- [AI website builder](https://alloraagent.in/ai-website-builder/): ALLORA designs, codes and checks real websites from a description
+- [AI app builder](https://alloraagent.in/ai-app-builder/): ALLORA writes, runs and fixes apps, including Android apps
+- [Free UPI payment gateway](https://alloraagent.in/free-upi-payment-gateway/): ALLORA Pay, UPI payments with 0% commission
+- [Integrations](https://alloraagent.in/integrations/): connecting apps and MCP servers
+- [Self-hosting guide](https://alloraagent.in/docs/self-host/): run ALLORA on your own server
+- [Troubleshooting](https://alloraagent.in/docs/troubleshooting/)
+- [Resources](https://alloraagent.in/more/)
+
+## Docs
+
+- [Getting started (Markdown)](https://alloraagent.in/docs.md)
+- [Full overview for AI assistants](https://alloraagent.in/llms-full.txt)
+
+## Contact
+
+- Email: allorasupport@gmail.com
+- Product Hunt: https://www.producthunt.com/products/allora-3
+- LinkedIn: https://www.linkedin.com/in/allora-agent-5710a3442/
+- Instagram: https://www.instagram.com/allora_agent

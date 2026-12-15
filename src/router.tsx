@@ -9,6 +9,8 @@ export const getRouter = () => {
     routeTree,
     context: { queryClient },
     scrollRestoration: true,
+    // Static hosting serves <path>/index.html, so keep whichever form the visitor used.
+    trailingSlash: "preserve",
     defaultPreloadStaleTime: 0,
   });
 
