@@ -2,8 +2,10 @@ import { createFileRoute } from "@tanstack/react-router";
 import { landingHead, type Faq } from "@/lib/seo";
 import { SiteSection } from "@/components/allora-site/site-page";
 import { LandingPage } from "@/components/allora-site/landing-page";
+import { ArrowUpRight } from "lucide-react";
 
 const PATH = "/testers/";
+const TRY_URL = "https://allora-testers.onrender.com";
 const REPO = "https://github.com/surendrarongal74-jpg/allora-testers";
 const FAQ: Faq = [
   {
@@ -55,6 +57,9 @@ function Page() {
           thousand different people in minutes. A college student on a budget Android phone, a retired banker, a
           startup founder on a MacBook: each one reacts the way that person would, and tells you what to fix.
         </p>
+        <a className="try-download" href={TRY_URL} target="_blank" rel="noreferrer">
+          Try ALLORA Testers <ArrowUpRight size={17} />
+        </a>
       </SiteSection>
       <SiteSection title="What you can test">
         <ul className="site-list">
@@ -88,6 +93,9 @@ function Page() {
           </a>
           .
         </p>
+        <a className="try-download" href={TRY_URL} target="_blank" rel="noreferrer">
+          Try it now <ArrowUpRight size={17} />
+        </a>
       </SiteSection>
     </LandingPage>
   );
