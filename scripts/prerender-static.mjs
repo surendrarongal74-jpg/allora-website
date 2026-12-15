@@ -9,7 +9,7 @@ const ORIGIN = "https://alloraagent.in";
 const routes = [
   "/", "/try", "/more/", "/plugins/submit/", "/integrations/", "/terms/", "/privacy/",
   "/supporter/", "/priority-support/", "/docs/self-host/", "/docs/troubleshooting/", "/download/",
-  "/free-ai-agent/", "/ai-agent-for-android/", "/manus-alternative/", "/ai-website-builder/", "/ai-app-builder/", "/free-upi-payment-gateway/",
+  "/free-ai-agent/", "/ai-agent-for-android/", "/manus-alternative/", "/ai-website-builder/", "/ai-app-builder/", "/free-upi-payment-gateway/", "/testers/",
 ];
 
 const server = (await import(pathToFileURL(path.resolve("dist/server/server.js")).href)).default;

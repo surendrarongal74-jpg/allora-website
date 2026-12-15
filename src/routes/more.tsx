@@ -14,6 +14,7 @@ const links = [
   { href: "/manus-alternative/", title: "Manus alternative", text: "A fair look at ALLORA as a free-to-use alternative to Manus." },
   { href: "/ai-website-builder/", title: "AI website builder", text: "An AI agent that builds and publishes real websites from a description." },
   { href: "/ai-app-builder/", title: "AI app builder", text: "Describe an app and let the ALLORA agent build it, including Android apps." },
+  { href: "/testers/", title: "ALLORA Testers", text: "Virtual people that test your website, APK, product or idea, with full reviews." },
   { href: "/free-upi-payment-gateway/", title: "Free UPI payment gateway", text: "ALLORA Pay: UPI payments with 0% commission, straight to your own UPI ID." },
   { href: "/download/", title: "Download", text: "Get the ALLORA Android app and the source for other platforms." },
   { href: "/plugins/submit/", title: "Submit a plugin", text: "Send us a GitHub repository or MCP server, or claim your app's page." },
