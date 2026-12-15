@@ -10,6 +10,7 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as TryRouteImport } from './routes/try'
+import { Route as TestersRouteImport } from './routes/testers'
 import { Route as TermsRouteImport } from './routes/terms'
 import { Route as SupporterRouteImport } from './routes/supporter'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
@@ -34,6 +35,11 @@ import { Route as DocsSelfHostRouteImport } from './routes/docs.self-host'
 const TryRoute = TryRouteImport.update({
   id: '/try',
   path: '/try',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TestersRoute = TestersRouteImport.update({
+  id: '/testers',
+  path: '/testers',
   getParentRoute: () => rootRouteImport,
 } as any)
 const TermsRoute = TermsRouteImport.update({
@@ -155,6 +161,7 @@ export interface FileRoutesByFullPath {
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/supporter': typeof SupporterRoute
   '/terms': typeof TermsRoute
+  '/testers': typeof TestersRoute
   '/try': typeof TryRoute
   '/docs/self-host': typeof DocsSelfHostRoute
   '/docs/troubleshooting': typeof DocsTroubleshootingRoute
@@ -178,6 +185,7 @@ export interface FileRoutesByTo {
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/supporter': typeof SupporterRoute
   '/terms': typeof TermsRoute
+  '/testers': typeof TestersRoute
   '/try': typeof TryRoute
   '/docs/self-host': typeof DocsSelfHostRoute
   '/docs/troubleshooting': typeof DocsTroubleshootingRoute
@@ -202,6 +210,7 @@ export interface FileRoutesById {
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/supporter': typeof SupporterRoute
   '/terms': typeof TermsRoute
+  '/testers': typeof TestersRoute
   '/try': typeof TryRoute
   '/docs/self-host': typeof DocsSelfHostRoute
   '/docs/troubleshooting': typeof DocsTroubleshootingRoute
@@ -227,6 +236,7 @@ export interface FileRouteTypes {
     | '/sitemap.xml'
     | '/supporter'
     | '/terms'
+    | '/testers'
     | '/try'
     | '/docs/self-host'
     | '/docs/troubleshooting'
@@ -250,6 +260,7 @@ export interface FileRouteTypes {
     | '/sitemap.xml'
     | '/supporter'
     | '/terms'
+    | '/testers'
     | '/try'
     | '/docs/self-host'
     | '/docs/troubleshooting'
@@ -273,6 +284,7 @@ export interface FileRouteTypes {
     | '/sitemap.xml'
     | '/supporter'
     | '/terms'
+    | '/testers'
     | '/try'
     | '/docs/self-host'
     | '/docs/troubleshooting'
@@ -297,6 +309,7 @@ export interface RootRouteChildren {
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   SupporterRoute: typeof SupporterRoute
   TermsRoute: typeof TermsRoute
+  TestersRoute: typeof TestersRoute
   TryRoute: typeof TryRoute
   DocsSelfHostRoute: typeof DocsSelfHostRoute
   DocsTroubleshootingRoute: typeof DocsTroubleshootingRoute
@@ -310,6 +323,13 @@ declare module '@tanstack/react-router' {
       path: '/try'
       fullPath: '/try'
       preLoaderRoute: typeof TryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/testers': {
+      id: '/testers'
+      path: '/testers'
+      fullPath: '/testers'
+      preLoaderRoute: typeof TestersRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/terms': {
@@ -473,6 +493,7 @@ const rootRouteChildren: RootRouteChildren = {
   SitemapDotxmlRoute: SitemapDotxmlRoute,
   SupporterRoute: SupporterRoute,
   TermsRoute: TermsRoute,
+  TestersRoute: TestersRoute,
   TryRoute: TryRoute,
   DocsSelfHostRoute: DocsSelfHostRoute,
   DocsTroubleshootingRoute: DocsTroubleshootingRoute,
