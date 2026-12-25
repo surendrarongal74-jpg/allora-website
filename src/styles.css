@@ -477,3 +477,46 @@
   .motion-reveal,.motion-reveal.is-visible { opacity:1;transform:none;transition:none; }
   .v2-button.dark:hover,.v2-nav-cta:hover,.v2-socials a:hover,.try-instructions article:hover { transform:none; }
 }
+
+
+/* ALLORA 2.0 public-site skin: the same midnight-blue glass language as the app. */
+.allora-body { background: #17264f; color: #f7f8ff; }
+.allora-site { --paper:#17264f; --ink:#f7f8ff; --muted:#aab6d2; --orange:#ff963d; --line:rgba(222,231,255,.14); background:radial-gradient(ellipse at 78% 8%,rgba(75,111,190,.25),transparent 42%),linear-gradient(145deg,#1b2c58 0%,#17264f 54%,#111d3d 100%); color:#f7f8ff; }
+.allora-site .site-nav { color:#f7f8ff; }
+.allora-site .desktop-nav a { color:#dce5ff; }
+.allora-site .nav-cta,.allora-site .dark-cta { background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.2); color:#fff!important; backdrop-filter:blur(18px); }
+.allora-site .nav-cta:hover,.allora-site .dark-cta:hover { background:#ff963d; border-color:#ff963d; }
+.allora-site .hero-wrap,.allora-site .hero-wrap .scroll-scrub { background:transparent; }
+.allora-site .hero-wrap .scroll-scrub__copy::before { background:radial-gradient(ellipse at center,rgba(23,38,79,.96),rgba(23,38,79,.76) 48%,transparent 78%); }
+.allora-site .hero-wrap .scroll-scrub__title { color:#f7f8ff; }
+.allora-site .hero-wrap .scroll-scrub__body { color:#c0cbe4; }
+.allora-site .hero-wrap .scroll-scrub__tags li { border-color:rgba(222,231,255,.24); background:rgba(255,255,255,.08); color:#e9efff; }
+.allora-site .section-kicker { color:#aab6d2; border-color:var(--line); }
+.allora-site .intro-section,.allora-site .capabilities-section,.allora-site .steps-section,.allora-site .faq-section,.allora-site .pricing-section { background:transparent; color:#f7f8ff; }
+.allora-site .intro-grid p,.allora-site .capability-card p,.allora-site .steps-section p,.allora-site .faq-grid p { color:#b7c3df; }
+.allora-site .capability-card,.allora-site .step-card,.allora-site .faq-grid article,.allora-site .pricing-card { background:rgba(31,46,82,.72); border:1px solid rgba(222,231,255,.14); color:#f7f8ff; box-shadow:0 20px 55px rgba(3,10,30,.18); backdrop-filter:blur(22px); }
+.allora-site .workspace-section,.allora-site .privacy-section { background:rgba(13,25,55,.42); color:#f7f8ff; }
+.allora-site .workspace-section p,.allora-site .privacy-section p { color:#bdc9e3; }
+.allora-site .site-footer { background:#101b39; color:#f7f8ff; }
+.allora-site .site-footer a,.allora-site .site-footer p { color:#b9c5e0; }
+.allora-site .hero-bottomline { color:#aab6d2; }
+.allora-site .v2-nav,.allora-site .v2-hero,.allora-site .v2-story,.allora-site .v2-capabilities,.allora-site .v2-workspace,.allora-site .v2-final,.allora-site .try-page { background:transparent; color:#f7f8ff; }
+.allora-site .v2-nav { background:rgba(17,29,61,.58); border-bottom:1px solid rgba(222,231,255,.1); backdrop-filter:blur(24px); }
+.allora-site .v2-nav nav a,.allora-site .v2-eyebrow,.allora-site .v2-proof,.allora-site .v2-story-copy>p,.allora-site .v2-section-head>p,.allora-site .v2-workspace-copy ul,.allora-site .v2-workspace-copy>p,.allora-site .try-copy>p { color:#b9c6e2; }
+.allora-site .v2-feature,.allora-site .v2-product-card,.allora-site .try-instructions article { background:rgba(31,46,82,.76); border-color:rgba(222,231,255,.15); color:#f7f8ff; box-shadow:0 22px 60px rgba(3,10,30,.2); backdrop-filter:blur(22px); }
+.allora-site .v2-feature p,.allora-site .v2-online,.allora-site .v2-chat-date,.allora-site .try-instructions p { color:#aab6d2; }
+.allora-site .v2-chat-agent { background:rgba(255,255,255,.08); border-color:rgba(222,231,255,.14); color:#f7f8ff; }
+.allora-site .v2-chat-agent p { color:#bdc9e3; }
+.allora-site .v2-chat-input { background:rgba(255,255,255,.08); border-color:rgba(222,231,255,.16); color:#aab6d2; }
+.allora-site .v2-how,.allora-site .v2-footer { background:#101b39; }
+.allora-site .v2-final { background:radial-gradient(ellipse at 50% 10%,rgba(67,99,167,.34),transparent 68%); }
+.allora-site .v2-final>p,.allora-site .try-benefits,.allora-site .try-note { color:#b9c6e2; }
+.allora-site .try-install { background:rgba(13,25,55,.42); color:#f7f8ff; }
+.allora-site .try-instructions article { background:rgba(31,46,82,.76); }
+.allora-site .try-device-screen { background:linear-gradient(165deg,#263b70,#1b2c58); color:#f7f8ff; }
+.allora-site .try-screen-prompt { background:rgba(255,255,255,.1); border-color:rgba(222,231,255,.15); color:#dce5ff; }
+.allora-site .try-screen-shortcuts span { background:rgba(255,255,255,.1); color:#dce5ff; }
+.allora-site .try-footer { border-color:rgba(222,231,255,.14); }
+@media (prefers-reduced-motion: reduce) {
+  .allora-site *, .allora-site *::before, .allora-site *::after { scroll-behavior:auto !important; animation-duration:.01ms !important; animation-iteration-count:1 !important; transition-duration:.01ms !important; }
+}
